@@ -20,11 +20,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  site:
+  # 1) met à jour le palmarès et prépare les fichiers du site
+  preparation:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -54,5 +52,13 @@ jobs:
         with:
           path: .
 
+  # 2) publie le site sur GitHub Pages
+  publication:
+    needs: preparation
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
       - id: deploiement
         uses: actions/deploy-pages@v5
