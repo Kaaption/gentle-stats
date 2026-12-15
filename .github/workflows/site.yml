@@ -26,7 +26,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deploiement.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # Liquipedia n'est interrogé que par la tâche quotidienne ou le bouton manuel,
       # pas à chaque push (leurs règles limitent le nombre de requêtes).
@@ -48,11 +48,11 @@ jobs:
           git add js/palmares-rocket-league.js
           git diff --cached --quiet || (git commit -m "Palmarès Rocket League : mise à jour depuis Liquipedia" && git push)
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: .
 
       - id: deploiement
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
