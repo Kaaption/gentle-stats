@@ -1,0 +1,58 @@
+name: Palmarès et publication du site
+
+on:
+  # chaque jour à 6 h (heure UTC)
+  schedule:
+    - cron: "0 6 * * *"
+  # bouton "Run workflow" dans l'onglet Actions
+  workflow_dispatch:
+  # à chaque modification envoyée sur GitHub
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # Liquipedia n'est interrogé que par la tâche quotidienne ou le bouton manuel,
+      # pas à chaque push (leurs règles limitent le nombre de requêtes).
+      - name: Mettre à jour le palmarès depuis Liquipedia
+        if: github.event_name != 'push'
+        run: |
+          curl -sSf --compressed \
+            -A "gentle-stats/1.0 (https://github.com/${{ github.repository }})" \
+            "https://liquipedia.net/rocketleague/api.php?action=parse&page=Gentle_Mates/Results&prop=text&format=json&formatversion=2" \
+            -o "$RUNNER_TEMP/resultats.json"
+          perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" > "$RUNNER_TEMP/palmares.js"
+          mv "$RUNNER_TEMP/palmares.js" js/palmares-rocket-league.js
+
+      - name: Enregistrer le palmarès s'il a changé
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/palmares-rocket-league.js
+          git diff --cached --quiet || (git commit -m "Palmarès Rocket League : mise à jour depuis Liquipedia" && git push)
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deploiement
+        uses: actions/deploy-pages@v4

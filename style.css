@@ -1,0 +1,381 @@
+/* ---------- Variables ---------- */
+:root {
+  --pink: #f4a7c9;        /* rose clair Gentle Mates : à ajuster si besoin */
+  --white: #ffffff;
+  --black: #000000;
+}
+
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--black);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--pink);
+  outline-offset: 3px;
+}
+
+/* ---------- En-tête ---------- */
+.site-header {
+  background: var(--white);
+  border-bottom: 4px solid var(--pink);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--black);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.nav a {
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 3px solid transparent;
+}
+
+.nav a:hover,
+.nav a.active {
+  border-bottom-color: var(--pink);
+}
+
+/* ---------- Page d'accueil ---------- */
+.hero {
+  padding: 6rem 0;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1.1;
+  font-weight: 900;
+  color: var(--pink);
+  -webkit-text-stroke: 2px var(--black);
+  paint-order: stroke fill;
+}
+
+.lead {
+  max-width: 36rem;
+  margin: 0 auto;
+  font-size: 1.2rem;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ---------- Menu déroulant "Jeux" ---------- */
+.has-dropdown {
+  position: relative;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 13rem;
+  margin: 0;
+  padding: 0.5rem 0;
+  list-style: none;
+  background: var(--white);
+  border: 3px solid var(--pink);
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* le menu s'ouvre au survol ou au clavier/tap */
+.has-dropdown:hover .dropdown,
+.has-dropdown:focus-within .dropdown {
+  display: block;
+}
+
+.dropdown a {
+  display: block;
+  padding: 0.5rem 1.25rem;
+  border-bottom: none;
+}
+
+.dropdown a:hover,
+.dropdown a:focus-visible {
+  background: var(--pink);
+  color: var(--black);
+}
+
+/* ---------- Pages de jeu ---------- */
+.page-title {
+  padding: 4rem 0 2rem;
+  text-align: center;
+}
+
+.page-title h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.25rem, 7vw, 3.5rem);
+  line-height: 1.1;
+  font-weight: 900;
+  color: var(--pink);
+  -webkit-text-stroke: 2px var(--black);
+  paint-order: stroke fill;
+}
+
+.page-title .lead {
+  max-width: 36rem;
+  margin: 0 auto;
+  font-size: 1.2rem;
+}
+
+.section {
+  padding: 2rem 0;
+}
+
+.section h2 {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding-bottom: 0.25rem;
+  font-size: 2rem;
+  border-bottom: 4px solid var(--pink);
+}
+
+.section p {
+  max-width: 65ch;
+  margin: 0;
+}
+
+.has-dropdown > a {
+  display: block;
+}
+
+/* ---------- Joueurs et coach ---------- */
+.roster {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.card {
+  width: 180px;
+  margin: 0;
+  text-align: center;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: var(--pink);
+  border: 3px solid var(--pink);
+  border-radius: 0.75rem;
+}
+
+.card figcaption {
+  margin-top: 0.75rem;
+  font-weight: 700;
+}
+
+/* cartes cliquables (joueurs) */
+.card-link {
+  text-decoration: none;
+}
+
+.card-link img {
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.card-link:hover img,
+.card-link:focus-visible img {
+  transform: translateY(-4px);
+  border-color: var(--black);
+}
+
+/* ---------- Page d'un joueur ---------- */
+.player {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 4rem;
+}
+
+.player-id {
+  width: 240px;
+  text-align: center;
+}
+
+.player-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: var(--pink);
+  border: 3px solid var(--pink);
+  border-radius: 0.75rem;
+}
+
+.player-id p {
+  margin: 0;
+  font-weight: 700;
+}
+
+.player-id .player-pseudo {
+  margin-top: 1rem;
+  font-size: 1.3rem;
+}
+
+.player-stats {
+  flex: 1;
+  min-width: 280px;
+  min-height: 360px;
+  padding: 1.5rem 2rem;
+  border: 3px solid var(--pink);
+  border-radius: 0.75rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0 0;
+}
+
+/* ordre affiché : chiffre, libellé, pourcentage */
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  background: var(--pink);
+  border-radius: 0.75rem;
+}
+
+.stat dd {
+  order: 1;
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.stat dt {
+  order: 2;
+  margin-top: 0.25rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.stat .stat-part {
+  order: 3;
+  margin-top: 1rem;
+  padding: 0.25rem 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  background: var(--white);
+  border-radius: 999px;
+}
+
+@media (max-width: 600px) {
+  .player {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .player-stats {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* ---------- Palmarès ---------- */
+.section h3 {
+  margin: 2rem 0 1rem;
+  font-size: 1.4rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.palmares {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.palmares th,
+.palmares td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 2px solid var(--pink);
+}
+
+.palmares th {
+  background: var(--pink);
+  color: var(--black);
+}
+
+.palmares td:first-child {
+  width: 6rem;
+  font-weight: 700;
+}
+
+.section p.source {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.palmares td:last-child,
+.palmares th:last-child {
+  width: 9rem;
+  white-space: nowrap;
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rocket League – Gentle Stats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gentle Stats</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+
+        <div class="has-dropdown">
+          <a href="#" class="active" aria-haspopup="true">Jeux</a>
+          <ul class="dropdown">
+            <li><a href="rocket-league.html">Rocket League</a></li>
+            </ul>  
+        </div>
+
+        <a href="#">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  <section class="page-title">
+    <div class="container">
+      <h1>Rocket League</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container roster">
+
+      <div class="roster-block">
+        <h2>Joueurs</h2>
+        <div class="cards">
+          <a class="card-link" href="joueurs/zen.html">
+            <figure class="card">
+              <img src="img/rocket-league/zen.jpg" alt="Zen">
+              <figcaption>Zen</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/atow.html">
+            <figure class="card">
+              <img src="img/rocket-league/atow.jpg" alt="Atow">
+              <figcaption>Atow</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/vatira.html">
+            <figure class="card">
+              <img src="img/rocket-league/vatira.jpg" alt="Vatira">
+              <figcaption>Vatira</figcaption>
+            </figure>
+          </a>
+        </div>
+      </div>
+
+      <div class="roster-block">
+        <h2>Coach</h2>
+        <div class="cards">
+          <figure class="card">
+            <img src="img/rocket-league/ferra.jpg" alt="Ferra">
+            <figcaption>Ferra</figcaption>
+          </figure>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+  <div class="container">
+    <h2>Palmarès</h2>
+
+    <h3 id="titre-saison">Saison 2026/2027</h3>
+    <div class="table-wrap">
+      <table class="palmares">
+        <thead>
+          <tr>
+            <th>Place</th>
+            <th>Événement</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody id="palmares-saison"></tbody>
+      </table>
+    </div>
+
+    <h3>Saisons précédentes</h3>
+    <div class="table-wrap">
+      <table class="palmares">
+        <thead>
+          <tr>
+            <th>Place</th>
+            <th>Événement</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody id="palmares-precedents"></tbody>
+      </table>
+    </div>
+
+    <p class="source">Source : <a href="https://liquipedia.net/rocketleague/Gentle_Mates/Results">Liquipedia</a> (CC-BY-SA 3.0), mis à jour chaque jour.</p>
+  </div>
+</section>
+</main>
+
+<script src="js/palmares-rocket-league.js"></script>
+<script src="js/palmares.js"></script>
+
+</body>
+</html>
