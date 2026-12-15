@@ -1,11 +1,6 @@
-// Stats des joueurs Rocket League : c'est ici qu'on les modifie.
-const STATS = {
-  zen:    { buts: 69, saves: 107, demos: 114 },
-  atow:   { buts: 69, saves: 75,  demos: 157 },
-  vatira: { buts: 70, saves: 87,  demos: 115 },
-};
-
 // Remplit le cadre "Statistiques" de la page du joueur.
+// STATS et STATS_SOURCE viennent de stats-rocket-league.js, mis à jour automatiquement chaque jour.
+
 const bloc = document.querySelector(".player-stats[data-player]");
 const joueur = STATS[bloc.dataset.player];
 
@@ -23,3 +18,7 @@ bloc.querySelectorAll("[data-stat]").forEach((dd) => {
 bloc.querySelectorAll("[data-part]").forEach((dd) => {
   dd.textContent = part(dd.dataset.part) + " de l’équipe";
 });
+
+bloc.querySelector(".source").innerHTML =
+  `${STATS_SOURCE.matchs} matchs RLCS et Coupe de France Slash depuis le ${STATS_SOURCE.depuis}. ` +
+  `Source : <a href="https://sarpbc.org/team/gentle-mates-alpine">sarpbc.org</a>, mis à jour chaque jour.`;

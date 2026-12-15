@@ -1,0 +1,376 @@
+{
+   "10009" : {
+      "compte" : true,
+      "date" : "2026-11-12",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 8,
+            "demos" : 15,
+            "saves" : 5
+         },
+         "vatira" : {
+            "buts" : 2,
+            "demos" : 9,
+            "saves" : 7
+         },
+         "zen" : {
+            "buts" : 3,
+            "demos" : 7,
+            "saves" : 9
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "10011" : {
+      "compte" : true,
+      "date" : "2026-11-12",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 9,
+            "demos" : 13,
+            "saves" : 8
+         },
+         "vatira" : {
+            "buts" : 5,
+            "demos" : 7,
+            "saves" : 12
+         },
+         "zen" : {
+            "buts" : 4,
+            "demos" : 9,
+            "saves" : 7
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "10266" : {
+      "compte" : true,
+      "date" : "2026-12-09",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 4,
+            "demos" : 10,
+            "saves" : 2
+         },
+         "vatira" : {
+            "buts" : 6,
+            "demos" : 4,
+            "saves" : 3
+         },
+         "zen" : {
+            "buts" : 0,
+            "demos" : 4,
+            "saves" : 6
+         }
+      },
+      "tournoi" : "RLCS Club Championship Kick-Off 2027"
+   },
+   "10272" : {
+      "compte" : true,
+      "date" : "2026-12-10",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 3,
+            "demos" : 11,
+            "saves" : 10
+         },
+         "vatira" : {
+            "buts" : 5,
+            "demos" : 8,
+            "saves" : 7
+         },
+         "zen" : {
+            "buts" : 4,
+            "demos" : 3,
+            "saves" : 7
+         }
+      },
+      "tournoi" : "RLCS Club Championship Kick-Off 2027"
+   },
+   "10288" : {
+      "compte" : true,
+      "date" : "2026-12-12",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 2,
+            "demos" : 12,
+            "saves" : 4
+         },
+         "vatira" : {
+            "buts" : 5,
+            "demos" : 3,
+            "saves" : 6
+         },
+         "zen" : {
+            "buts" : 6,
+            "demos" : 8,
+            "saves" : 10
+         }
+      },
+      "tournoi" : "RLCS Club Championship Kick-Off 2027"
+   },
+   "10687" : {
+      "compte" : true,
+      "date" : "2026-12-12",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 6,
+            "demos" : 8,
+            "saves" : 7
+         },
+         "vatira" : {
+            "buts" : 2,
+            "demos" : 5,
+            "saves" : 5
+         },
+         "zen" : {
+            "buts" : 4,
+            "demos" : 9,
+            "saves" : 8
+         }
+      },
+      "tournoi" : "RLCS Club Championship Kick-Off 2027"
+   },
+   "10692" : {
+      "compte" : true,
+      "date" : "2026-12-13",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 3,
+            "demos" : 13,
+            "saves" : 9
+         },
+         "vatira" : {
+            "buts" : 4,
+            "demos" : 9,
+            "saves" : 6
+         },
+         "zen" : {
+            "buts" : 4,
+            "demos" : 6,
+            "saves" : 11
+         }
+      },
+      "tournoi" : "RLCS Club Championship Kick-Off 2027"
+   },
+   "7250" : {
+      "compte" : true,
+      "date" : "2026-11-02",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 3,
+            "demos" : 5,
+            "saves" : 3
+         },
+         "vatira" : {
+            "buts" : 5,
+            "demos" : 9,
+            "saves" : 4
+         },
+         "zen" : {
+            "buts" : 5,
+            "demos" : 2,
+            "saves" : 6
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "7253" : {
+      "compte" : true,
+      "date" : "2026-11-02",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 6,
+            "demos" : 8,
+            "saves" : 1
+         },
+         "vatira" : {
+            "buts" : 8,
+            "demos" : 9,
+            "saves" : 5
+         },
+         "zen" : {
+            "buts" : 8,
+            "demos" : 7,
+            "saves" : 8
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "7256" : {
+      "compte" : true,
+      "date" : "2026-11-03",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 7,
+            "demos" : 6,
+            "saves" : 3
+         },
+         "vatira" : {
+            "buts" : 5,
+            "demos" : 11,
+            "saves" : 8
+         },
+         "zen" : {
+            "buts" : 2,
+            "demos" : 12,
+            "saves" : 7
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "7258" : {
+      "compte" : true,
+      "date" : "2026-11-03",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 3,
+            "demos" : 13,
+            "saves" : 3
+         },
+         "vatira" : {
+            "buts" : 3,
+            "demos" : 5,
+            "saves" : 5
+         },
+         "zen" : {
+            "buts" : 3,
+            "demos" : 3,
+            "saves" : 6
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "7261" : {
+      "compte" : true,
+      "date" : "2026-11-04",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 6,
+            "demos" : 5,
+            "saves" : 5
+         },
+         "vatira" : {
+            "buts" : 3,
+            "demos" : 8,
+            "saves" : 3
+         },
+         "zen" : {
+            "buts" : 5,
+            "demos" : 8,
+            "saves" : 7
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "7266" : {
+      "compte" : true,
+      "date" : "2026-11-09",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 1,
+            "demos" : 10,
+            "saves" : 4
+         },
+         "vatira" : {
+            "buts" : 3,
+            "demos" : 7,
+            "saves" : 5
+         },
+         "zen" : {
+            "buts" : 0,
+            "demos" : 9,
+            "saves" : 4
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "7269" : {
+      "compte" : true,
+      "date" : "2026-11-09",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 4,
+            "demos" : 10,
+            "saves" : 5
+         },
+         "vatira" : {
+            "buts" : 7,
+            "demos" : 5,
+            "saves" : 2
+         },
+         "zen" : {
+            "buts" : 3,
+            "demos" : 6,
+            "saves" : 4
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "7271" : {
+      "compte" : true,
+      "date" : "2026-11-10",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 1,
+            "demos" : 11,
+            "saves" : 2
+         },
+         "vatira" : {
+            "buts" : 4,
+            "demos" : 4,
+            "saves" : 2
+         },
+         "zen" : {
+            "buts" : 3,
+            "demos" : 9,
+            "saves" : 2
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "7273" : {
+      "compte" : true,
+      "date" : "2026-11-10",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 1,
+            "demos" : 1,
+            "saves" : 3
+         },
+         "vatira" : {
+            "buts" : 1,
+            "demos" : 4,
+            "saves" : 3
+         },
+         "zen" : {
+            "buts" : 7,
+            "demos" : 7,
+            "saves" : 3
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   },
+   "7278" : {
+      "compte" : true,
+      "date" : "2026-11-11",
+      "joueurs" : {
+         "atow" : {
+            "buts" : 2,
+            "demos" : 6,
+            "saves" : 1
+         },
+         "vatira" : {
+            "buts" : 2,
+            "demos" : 8,
+            "saves" : 4
+         },
+         "zen" : {
+            "buts" : 8,
+            "demos" : 5,
+            "saves" : 2
+         }
+      },
+      "tournoi" : "Coupe de France Slash 2026"
+   }
+}
