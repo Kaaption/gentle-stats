@@ -1,13 +1,14 @@
 #!/usr/bin/perl
-# Transforme la réponse de l'API Liquipedia (page "Gentle_Mates/Results")
-# en fichier js/palmares-rocket-league.js, avec uniquement les top 1, 2, 3 et 3-4.
+# Transforme la réponse de l'API Liquipedia (page "<équipe>/Results")
+# en fichier js/palmares-<jeu>.js, avec uniquement les top 1, 2, 3 et 3-4.
 #
-# Utilisation : perl scripts/maj-palmares.pl resultats.json > js/palmares-rocket-league.js
+# Utilisation : perl scripts/maj-palmares.pl resultats.json adresse-de-la-page > js/palmares-<jeu>.js
 use strict;
 use warnings;
 use JSON::PP;
 
 my $fichier = shift or die "Indique le fichier JSON de Liquipedia\n";
+my $source  = shift // 'https://liquipedia.net/rocketleague/Gentle_Mates/Results';
 open my $fh, '<:raw', $fichier or die "Impossible d'ouvrir $fichier : $!\n";
 my $brut = do { local $/; <$fh> };
 close $fh;
@@ -69,7 +70,7 @@ die "Aucun résultat trouvé : la page Liquipedia a peut-être changé de format
 my $json = JSON::PP->new->utf8->canonical;
 binmode STDOUT, ':raw';
 print "// Fichier généré automatiquement depuis Liquipedia : ne pas modifier à la main.\n";
-print "// Source : https://liquipedia.net/rocketleague/Gentle_Mates/Results (CC-BY-SA 3.0)\n";
+print "// Source : $source (CC-BY-SA 3.0)\n";
 print "const PALMARES = [\n";
 print "  ", $json->encode($_), ",\n" for @resultats;
 print "];\n";

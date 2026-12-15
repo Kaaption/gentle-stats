@@ -21,4 +21,5 @@ bloc.querySelectorAll("[data-part]").forEach((dd) => {
 
 bloc.querySelector(".source").innerHTML =
   `${STATS_SOURCE.matchs} matchs RLCS et Coupe de France Slash depuis le ${STATS_SOURCE.depuis}. ` +
-  `Source : <a href="https://sarpbc.org/team/gentle-mates-alpine">sarpbc.org</a>, mis à jour chaque jour.`;
+  `Source : <a href="https://sarpbc.org/team/gentle-mates-alpine">sarpbc.org</a>, mis à jour chaque jour. ` +
+  `Stats uniquement chez Gentle Mates (M8).`;

@@ -1,8 +1,9 @@
-// Affiche le palmarès (PALMARES vient de palmares-rocket-league.js, mis à jour automatiquement).
+// Affiche le palmarès d'une page de jeu.
+// PALMARES vient du fichier palmares-<jeu>.js chargé juste avant, mis à jour automatiquement.
 
 // Date de la keynote Gentle Mates qui ouvre la saison en cours (année-mois-jour).
 // À changer à chaque nouvelle keynote.
-const DEBUT_SAISON = "2026-11-01";
+const DEBUT_SAISON = "2026-11-02";
 
 const annee = Number(DEBUT_SAISON.slice(0, 4));
 document.getElementById("titre-saison").textContent = `Saison ${annee}/${annee + 1}`;
