@@ -270,13 +270,49 @@ a {
   font-size: 1.3rem;
 }
 
-.player-stats {
+/* colonne de droite : statistiques puis réseaux sociaux */
+.player-main {
   flex: 1;
   min-width: 280px;
-  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.player-stats,
+.player-socials {
   padding: 1.5rem 2rem;
   border: 3px solid var(--pink);
   border-radius: 0.75rem;
+}
+
+.player-stats {
+  min-height: 360px;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.socials a {
+  display: block;
+  padding: 0.6rem 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--pink);
+  border: 3px solid var(--pink);
+  border-radius: 999px;
+  transition: border-color 0.15s;
+}
+
+.socials a:hover,
+.socials a:focus-visible {
+  border-color: var(--black);
 }
 
 .stats {
@@ -331,7 +367,7 @@ a {
     gap: 2rem;
   }
 
-  .player-stats {
+  .player-main {
     width: 100%;
     min-width: 0;
   }
