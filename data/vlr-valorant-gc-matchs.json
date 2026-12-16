@@ -45,6 +45,10 @@
             "kills" : 22
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607646" : {
@@ -95,6 +99,10 @@
             "kills" : 44
          }
       },
+      "maps" : {
+         "gagnees" : 1,
+         "perdues" : 2
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607651" : {
@@ -140,6 +148,10 @@
             "hs" : 36,
             "kills" : 30
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
@@ -190,6 +202,10 @@
             "kills" : 30
          }
       },
+      "maps" : {
+         "gagnees" : 1,
+         "perdues" : 2
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607659" : {
@@ -235,6 +251,10 @@
             "hs" : 37,
             "kills" : 31
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
@@ -284,6 +304,10 @@
             "kills" : 46
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607673" : {
@@ -331,6 +355,10 @@
             "hs" : 32,
             "kills" : 25
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
@@ -382,6 +410,10 @@
             "kills" : 41
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607686" : {
@@ -430,6 +462,10 @@
             "kills" : 36
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "625800" : {
@@ -474,6 +510,10 @@
             "hs" : 50,
             "kills" : 22
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
@@ -522,6 +562,10 @@
             "kills" : 39
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "625802" : {
@@ -569,6 +613,10 @@
             "kills" : 48
          }
       },
+      "maps" : {
+         "gagnees" : 3,
+         "perdues" : 0
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "664308" : {
@@ -613,6 +661,10 @@
             "hs" : 44,
             "kills" : 28
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
@@ -660,6 +712,10 @@
             "hs" : 32,
             "kills" : 32
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
@@ -709,6 +765,10 @@
             "kills" : 50
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "666215" : {
@@ -757,6 +817,10 @@
             "kills" : 35
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "666224" : {
@@ -803,6 +867,10 @@
             "hs" : 43,
             "kills" : 33
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
@@ -853,6 +921,10 @@
             "kills" : 49
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "671702" : {
@@ -901,6 +973,10 @@
             "hs" : 29,
             "kills" : 39
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
@@ -951,6 +1027,10 @@
             "kills" : 36
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "671714" : {
@@ -1000,6 +1080,10 @@
             "kills" : 55
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "680955" : {
@@ -1047,6 +1131,10 @@
             "kills" : 46
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "680957" : {
@@ -1093,6 +1181,10 @@
             "hs" : 36,
             "kills" : 29
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
@@ -1142,6 +1234,10 @@
             "kills" : 40
          }
       },
+      "maps" : {
+         "gagnees" : 0,
+         "perdues" : 3
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "715874" : {
@@ -1188,6 +1284,10 @@
             "kills" : 35
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "715880" : {
@@ -1232,6 +1332,10 @@
             "hs" : 33,
             "kills" : 29
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
@@ -1278,6 +1382,10 @@
             "kills" : 22
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716578" : {
@@ -1322,6 +1430,10 @@
             "hs" : 23,
             "kills" : 26
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
@@ -1370,6 +1482,10 @@
             "kills" : 37
          }
       },
+      "maps" : {
+         "gagnees" : 1,
+         "perdues" : 2
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716590" : {
@@ -1414,6 +1530,10 @@
             "hs" : 28,
             "kills" : 29
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
@@ -1463,6 +1583,10 @@
             "kills" : 53
          }
       },
+      "maps" : {
+         "gagnees" : 1,
+         "perdues" : 2
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716632" : {
@@ -1510,6 +1634,10 @@
             "kills" : 21
          }
       },
+      "maps" : {
+         "gagnees" : 0,
+         "perdues" : 2
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716636" : {
@@ -1547,6 +1675,10 @@
             "hs" : 35,
             "kills" : 33
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
@@ -1594,6 +1726,10 @@
             "hs" : 21,
             "kills" : 31
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
@@ -1643,6 +1779,10 @@
             "kills" : 52
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
+      },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "732792" : {
@@ -1688,6 +1828,10 @@
             "hs" : 35,
             "kills" : 43
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
@@ -1739,6 +1883,10 @@
             "hs" : 28,
             "kills" : 53
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 3
       },
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
@@ -1795,6 +1943,10 @@
             "kills" : 57
          }
       },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
+      },
       "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
    },
    "773433" : {
@@ -1846,6 +1998,10 @@
             "hs" : 40,
             "kills" : 23
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 0
       },
       "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
    },
@@ -1902,6 +2058,10 @@
             "hs" : 28,
             "kills" : 34
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 1
       },
       "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
    },
@@ -1960,6 +2120,10 @@
             "hs" : 34,
             "kills" : 81
          }
+      },
+      "maps" : {
+         "gagnees" : 2,
+         "perdues" : 3
       },
       "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
    }

@@ -8,3 +8,7 @@ const STATS = {
   ruxic: {"agents":{},"assists":0,"hs":0,"kills":0,"matchs":0,"part_assists":0,"part_kills":0},
 };
 const STATS_SOURCE = {"matchs":0};
+const STATS_COACHS = {
+  desmo: {"depuis":"25/11/2026","gagnees":0,"perdues":0},
+  kaplan: {"depuis":"25/11/2026","gagnees":0,"perdues":0},
+};

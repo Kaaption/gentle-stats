@@ -17,6 +17,8 @@ my @EQUIPES = (
     nom      => 'valorant-gc',
     liste    => 'https://www.vlr.gg/team/matches/21093/gentle-mates-gc/?group=completed',
     tag      => 'M8GC',                        # sigle de l'équipe sur les pages de match
+    nom_equipe => 'Gentle Mates GC',             # nom de l'équipe dans l'en-tête des maps
+    coachs   => { ex6tenz => '2026-01-24', idex => '2026-01-24' },  # arrivée comme coach
     depuis   => '2026-01-01',                  # matchs plus anciens ignorés (année-mois-jour)
     tournois => qr/Game Changers/i,            # tournois comptés : VCT Game Changers
     joueurs  => {                              # identifiant VLR.gg => identifiant du site
@@ -27,6 +29,8 @@ my @EQUIPES = (
     nom      => 'valorant',
     liste    => 'https://www.vlr.gg/team/matches/12694/gentle-mates/?group=completed',
     tag      => 'M8',
+    nom_equipe => 'Gentle Mates',
+    coachs   => { kaplan => '2026-11-25', desmo => '2026-11-25' },
     depuis   => '2027-01-01',                  # arrivée du roster 2027
     tournois => qr/VCT|Champions Tour|Valorant Champions|Masters/i,  # tournois officiels VCT
     joueurs  => {
@@ -58,7 +62,7 @@ sub valeur {  # valeur "les deux côtés" d'une case de stats
 
 # Lit une page de match : tournoi, date, stats et agents des joueurs de l'équipe sur toute la série
 sub lire_match {
-  my ($html, $tag) = @_;
+  my ($html, $tag, $nom_equipe) = @_;
 
   my ($evt) = $html =~ /class="match-header-event[^"]*".*?<div[^>]*>(.*?)<\/div>/s;
   my ($date) = $html =~ /data-utc-ts="(\d{4}-\d\d-\d\d)/;
@@ -92,13 +96,26 @@ sub lire_match {
     }
   }
 
+  # Maps gagnées et perdues : score de chaque map dans son en-tête
+  my %maps = (gagnees => 0, perdues => 0);
+  while ($html =~ /class="vm-stats-game[^"]*" data-game-id="\d+">(.*?)class="vlr-rounds/gs) {
+    my $entete = $1;
+    my @noms   = map { s/^\s+|\s+$//gr } $entete =~ /class="team-name">(.*?)<\/div>/gs;
+    my @scores = $entete =~ /class="score[^"]*"[^>]*>\s*(\d+)/g;
+    next unless @noms == 2 && @scores == 2 && $scores[0] != $scores[1];
+    my ($nous) = grep { $noms[$_] eq $nom_equipe } 0, 1;
+    next unless defined $nous;
+    my $gagne = $scores[$nous] > $scores[1 - $nous];
+    $maps{ $gagne ? 'gagnees' : 'perdues' }++;
+  }
+
   # Totaux de toute l'équipe sur la série (remplaçants compris)
   my %equipe = (kills => 0, assists => 0);
   for my $s (values %stats) {
     $equipe{kills}   += $s->{kills};
     $equipe{assists} += $s->{assists};
   }
-  return { tournoi => $evt, date => $date, stats => \%stats, equipe => \%equipe };
+  return { tournoi => $evt, date => $date, stats => \%stats, equipe => \%equipe, maps => \%maps };
 }
 
 # ---------- Traitement de chaque équipe ----------
@@ -135,8 +152,8 @@ for my $eq (@EQUIPES) {
 
   # Lecture des nouveaux matchs
   for my $id (sort { $a <=> $b } keys %trouves) {
-    next if $cache->{$id} && (!$cache->{$id}{compte} || $cache->{$id}{agents_lus});
-    my $match = eval { lire_match(telecharger($trouves{$id}), $eq->{tag}) };
+    next if $cache->{$id} && (!$cache->{$id}{compte} || $cache->{$id}{maps});
+    my $match = eval { lire_match(telecharger($trouves{$id}), $eq->{tag}, $eq->{nom_equipe}) };
     unless ($match) {
       warn "Match $id : page illisible, ignoré pour aujourd'hui\n";
       next;
@@ -161,6 +178,7 @@ for my $eq (@EQUIPES) {
       joueuses   => \%nos_stats,
       equipe     => $match->{equipe},
       agents_lus => JSON::PP::true,
+      maps       => $match->{maps},
     };
     print "  compté : $match->{date} $match->{tournoi} ($id)\n";
   }
@@ -207,6 +225,17 @@ for my $eq (@EQUIPES) {
     $agents_vus{$_} = 1 for keys %{ $t->{agents} };
   }
 
+  # Coachs : maps gagnées et perdues, seulement depuis leur arrivée comme coach
+  my %coachs = map { $_ => { gagnees => 0, perdues => 0, depuis => join('/', reverse split /-/, $eq->{coachs}{$_}) } }
+               keys %{ $eq->{coachs} };
+  for my $match (values %$cache) {
+    next unless $match->{compte} && $match->{maps};
+    for my $c (keys %coachs) {
+      next if $match->{date} lt $eq->{coachs}{$c};
+      $coachs{$c}{$_} += $match->{maps}{$_} for qw(gagnees perdues);
+    }
+  }
+
   # Écriture des fichiers
   mkdir 'data' unless -d 'data';
   open my $fc, '>:raw', $cache_fichier or die "$cache_fichier : $!\n";
@@ -220,6 +249,9 @@ for my $eq (@EQUIPES) {
   print $fs "  $_: ", $court->encode($stats{$_}), ",\n" for sort keys %stats;
   print $fs "};\n";
   print $fs "const STATS_SOURCE = ", $court->encode({ matchs => $nb_matchs }), ";\n";
+  print $fs "const STATS_COACHS = {\n";
+  print $fs "  $_: ", $court->encode($coachs{$_}), ",\n" for sort keys %coachs;
+  print $fs "};\n";
   close $fs;
 
   print "  $nb_matchs matchs comptés.\n";

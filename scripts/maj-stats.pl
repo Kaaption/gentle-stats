@@ -12,6 +12,9 @@ use JSON::PP;
 
 # ---------- Réglages ----------
 my $DEPUIS  = '2026-10-28';           # arrivée de Zen chez Gentle Mates (année-mois-jour)
+my %COACHS  = (                        # identifiant du site => arrivée comme coach (année-mois-jour)
+  ferra => '2026-11-25',
+);
 my $EQUIPE  = 'gentle-mates-alpine';  # identifiant de l'équipe sur sarpbc.org
 my %JOUEURS = (                       # identifiant sarpbc => identifiant du site
   'zen-aidan-hui' => 'zen',
@@ -73,7 +76,19 @@ sub lire_match {
     }
     last;  # le premier tableau est celui de toute la série
   }
-  return { tournoi => $tournoi, date => $date, stats => \%stats };
+  # Score de chaque manche ("Game") : gagnée ou perdue par Gentle Mates
+  my %manches = (gagnees => 0, perdues => 0);
+  for my $ligne (@lignes) {
+    next unless $ligne =~ /^\d+\. Game \d+ /;
+    my @equipes = $ligne =~ /\]\(https:\/\/sarpbc\.org\/team\/([a-z0-9-]+)\)/g;
+    my ($s1, $s2) = $ligne =~ /\)(\d+)\x{e2}\x{80}\x{93}(\d+) \[/ or next;
+    next unless @equipes == 2 && $s1 != $s2;
+    my $nous_premiers = $equipes[0] eq $EQUIPE;
+    next unless $nous_premiers || $equipes[1] eq $EQUIPE;
+    my $gagne = $nous_premiers ? $s1 > $s2 : $s2 > $s1;
+    $manches{ $gagne ? 'gagnees' : 'perdues' }++;
+  }
+  return { tournoi => $tournoi, date => $date, stats => \%stats, manches => \%manches };
 }
 
 # ---------- Matchs déjà connus ----------
@@ -96,7 +111,8 @@ for my $page (@pages) {
 
 # ---------- Lecture des nouveaux matchs ----------
 for my $id (sort { $a <=> $b } keys %trouves) {
-  next if $cache->{$id};
+  # déjà connu (les anciens matchs sans scores de manches sont relus une fois)
+  next if $cache->{$id} && (!$cache->{$id}{compte} || $cache->{$id}{manches});
   my $match = lire_match(telecharger($trouves{$id}));
   unless ($match) {
     warn "Match $id : page illisible, ignoré pour aujourd'hui\n";
@@ -121,6 +137,7 @@ for my $id (sort { $a <=> $b } keys %trouves) {
     tournoi => $match->{tournoi},
     compte  => JSON::PP::true,
     joueurs => \%nos_stats,
+    manches => $match->{manches},
   };
   print "  compté : $match->{date} $match->{tournoi} ($id)\n";
 }
@@ -137,6 +154,16 @@ for my $match (values %$cache) {
 }
 die "Aucun match compté : la page sarpbc.org a peut-être changé de format\n" unless $nb_matchs;
 
+# Coachs : maps (manches) gagnées et perdues, seulement depuis leur arrivée comme coach
+my %coachs = map { $_ => { gagnees => 0, perdues => 0, depuis => join('/', reverse split /-/, $COACHS{$_}) } } keys %COACHS;
+for my $match (values %$cache) {
+  next unless $match->{compte} && $match->{manches};
+  for my $c (keys %COACHS) {
+    next if $match->{date} lt $COACHS{$c};
+    $coachs{$c}{$_} += $match->{manches}{$_} for qw(gagnees perdues);
+  }
+}
+
 # ---------- Écriture des fichiers ----------
 mkdir 'data' unless -d 'data';
 open my $fc, '>:raw', $CACHE or die "$CACHE : $!\n";
@@ -152,6 +179,9 @@ print $fs "const STATS = {\n";
 print $fs "  $_: ", $court->encode($totaux{$_}), ",\n" for sort keys %totaux;
 print $fs "};\n";
 print $fs "const STATS_SOURCE = ", $court->encode({ depuis => "$j/$m/$a", matchs => $nb_matchs }), ";\n";
+print $fs "const STATS_COACHS = {\n";
+print $fs "  $_: ", $court->encode($coachs{$_}), ",\n" for sort keys %coachs;
+print $fs "};\n";
 close $fs;
 
 print "$nb_matchs matchs comptés.\n";

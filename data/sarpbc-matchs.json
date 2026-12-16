@@ -19,6 +19,10 @@
             "saves" : 9
          }
       },
+      "manches" : {
+         "gagnees" : 4,
+         "perdues" : 1
+      },
       "tournoi" : "Coupe de France Slash 2026"
    },
    "10011" : {
@@ -40,6 +44,10 @@
             "demos" : 9,
             "saves" : 7
          }
+      },
+      "manches" : {
+         "gagnees" : 4,
+         "perdues" : 1
       },
       "tournoi" : "Coupe de France Slash 2026"
    },
@@ -63,6 +71,10 @@
             "saves" : 6
          }
       },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 0
+      },
       "tournoi" : "RLCS Club Championship Kick-Off 2027"
    },
    "10272" : {
@@ -84,6 +96,10 @@
             "demos" : 3,
             "saves" : 7
          }
+      },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 2
       },
       "tournoi" : "RLCS Club Championship Kick-Off 2027"
    },
@@ -107,6 +123,10 @@
             "saves" : 10
          }
       },
+      "manches" : {
+         "gagnees" : 4,
+         "perdues" : 0
+      },
       "tournoi" : "RLCS Club Championship Kick-Off 2027"
    },
    "10687" : {
@@ -128,6 +148,10 @@
             "demos" : 9,
             "saves" : 8
          }
+      },
+      "manches" : {
+         "gagnees" : 4,
+         "perdues" : 0
       },
       "tournoi" : "RLCS Club Championship Kick-Off 2027"
    },
@@ -151,6 +175,10 @@
             "saves" : 11
          }
       },
+      "manches" : {
+         "gagnees" : 4,
+         "perdues" : 1
+      },
       "tournoi" : "RLCS Club Championship Kick-Off 2027"
    },
    "7250" : {
@@ -172,6 +200,10 @@
             "demos" : 2,
             "saves" : 6
          }
+      },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 0
       },
       "tournoi" : "Coupe de France Slash 2026"
    },
@@ -195,6 +227,10 @@
             "saves" : 8
          }
       },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 1
+      },
       "tournoi" : "Coupe de France Slash 2026"
    },
    "7256" : {
@@ -216,6 +252,10 @@
             "demos" : 12,
             "saves" : 7
          }
+      },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 1
       },
       "tournoi" : "Coupe de France Slash 2026"
    },
@@ -239,6 +279,10 @@
             "saves" : 6
          }
       },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 1
+      },
       "tournoi" : "Coupe de France Slash 2026"
    },
    "7261" : {
@@ -260,6 +304,10 @@
             "demos" : 8,
             "saves" : 7
          }
+      },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 0
       },
       "tournoi" : "Coupe de France Slash 2026"
    },
@@ -283,6 +331,10 @@
             "saves" : 4
          }
       },
+      "manches" : {
+         "gagnees" : 0,
+         "perdues" : 3
+      },
       "tournoi" : "Coupe de France Slash 2026"
    },
    "7269" : {
@@ -304,6 +356,10 @@
             "demos" : 6,
             "saves" : 4
          }
+      },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 0
       },
       "tournoi" : "Coupe de France Slash 2026"
    },
@@ -327,6 +383,10 @@
             "saves" : 2
          }
       },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 0
+      },
       "tournoi" : "Coupe de France Slash 2026"
    },
    "7273" : {
@@ -349,6 +409,10 @@
             "saves" : 3
          }
       },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 0
+      },
       "tournoi" : "Coupe de France Slash 2026"
    },
    "7278" : {
@@ -370,6 +434,10 @@
             "demos" : 5,
             "saves" : 2
          }
+      },
+      "manches" : {
+         "gagnees" : 3,
+         "perdues" : 0
       },
       "tournoi" : "Coupe de France Slash 2026"
    }

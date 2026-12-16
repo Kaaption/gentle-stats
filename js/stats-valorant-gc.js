@@ -8,3 +8,7 @@ const STATS = {
   wens: {"agents":{"Cypher":72,"Killjoy":6,"Omen":1,"Viper":21,"Vyse":8},"assists":453,"hs":33.6,"kills":1545,"matchs":41,"part_assists":14.7,"part_kills":18.9},
 };
 const STATS_SOURCE = {"matchs":41};
+const STATS_COACHS = {
+  ex6tenz: {"depuis":"24/01/2026","gagnees":75,"perdues":33},
+  idex: {"depuis":"24/01/2026","gagnees":75,"perdues":33},
+};
