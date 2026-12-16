@@ -409,6 +409,25 @@ a {
   border-radius: 999px;
 }
 
+/* stats par mode de jeu (Call of Duty) : un titre puis des cases plus basses */
+.stats-mode h3 {
+  margin: 1.5rem 0 0;
+  font-size: 1.2rem;
+}
+
+.stats-mode .stat {
+  min-height: 0;
+  padding: 1.25rem 1rem;
+}
+
+.stats-mode .stat dd:not(.stat-part) {
+  font-size: 2.5rem;
+}
+
+.player-stats-anciens {
+  min-height: 0;
+}
+
 @media (max-width: 600px) {
   .player {
     flex-direction: column;

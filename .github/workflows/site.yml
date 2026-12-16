@@ -30,6 +30,7 @@ jobs:
       palmares: ${{ steps.palmares.outcome }}
       stats: ${{ steps.stats.outcome }}
       stats_vlr: ${{ steps.stats_vlr.outcome }}
+      stats_cod: ${{ steps.stats_cod.outcome }}
     steps:
       - uses: actions/checkout@v7
 
@@ -73,6 +74,12 @@ jobs:
         continue-on-error: true
         run: perl scripts/maj-stats-vlr.pl
 
+      - name: Mettre à jour les stats Call of Duty depuis codmunity.gg
+        id: stats_cod
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: perl scripts/maj-stats-codmunity.pl
+
       - name: Enregistrer les données si elles ont changé
         if: github.event_name != 'push'
         run: |
@@ -100,9 +107,10 @@ jobs:
 
       # Le site est publié, mais la tâche passe au rouge pour signaler la source en échec.
       - name: Signaler une mise à jour échouée
-        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure' || needs.preparation.outputs.stats_vlr == 'failure'
+        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure' || needs.preparation.outputs.stats_vlr == 'failure' || needs.preparation.outputs.stats_cod == 'failure'
         run: |
           echo "Palmarès (Liquipedia) : ${{ needs.preparation.outputs.palmares }}"
           echo "Stats (sarpbc.org) : ${{ needs.preparation.outputs.stats }}"
           echo "Stats Valorant (VLR.gg) : ${{ needs.preparation.outputs.stats_vlr }}"
+          echo "Stats Call of Duty (codmunity.gg) : ${{ needs.preparation.outputs.stats_cod }}"
           exit 1
