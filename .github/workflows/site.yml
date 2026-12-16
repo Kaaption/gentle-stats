@@ -45,7 +45,7 @@ jobs:
           equipes="
           rocketleague Gentle_Mates       js/palmares-rocket-league.js
           valorant     Gentle_Mates_GC    js/palmares-valorant-gc.js
-          callofduty   Paris_Gentle_Mates js/palmares-call-of-duty.js  Call of Duty League|Invitational
+          callofduty   Paris_Gentle_Mates js/palmares-call-of-duty.js  Call of Duty League|Invitational|Esports World Cup
           "
           premier=1
           echo "$equipes" | while read -r wiki page fichier filtre; do
