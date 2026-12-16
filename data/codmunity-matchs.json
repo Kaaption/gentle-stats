@@ -282,40 +282,114 @@
       "date" : "2026-12-06"
    },
    "13488" : {
+      "breakingpoint" : 358257,
       "cartes" : [
          {
             "eux" : 250,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 22,
+                  "morts" : 28
+               },
+               "abuzah" : {
+                  "kills" : 23,
+                  "morts" : 29
+               },
+               "drazah" : {
+                  "kills" : 24,
+                  "morts" : 28
+               },
+               "joedeceives" : {
+                  "kills" : 26,
+                  "morts" : 26
+               }
+            },
             "mode" : "Hardpoint",
             "nous" : 174,
-            "numero" : 1
+            "numero" : 1,
+            "source" : "breakingpoint"
          },
          {
             "eux" : 6,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 1,
+                  "morts" : 7
+               },
+               "abuzah" : {
+                  "kills" : 4,
+                  "morts" : 6
+               },
+               "drazah" : {
+                  "kills" : 0,
+                  "morts" : 7
+               },
+               "joedeceives" : {
+                  "kills" : 7,
+                  "morts" : 6
+               }
+            },
             "mode" : "Search & Destroy",
             "nous" : 1,
-            "numero" : 2
+            "numero" : 2,
+            "source" : "breakingpoint"
          },
          {
             "eux" : 158,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 22,
+                  "morts" : 29
+               },
+               "abuzah" : {
+                  "kills" : 21,
+                  "morts" : 26
+               },
+               "drazah" : {
+                  "kills" : 25,
+                  "morts" : 30
+               },
+               "joedeceives" : {
+                  "kills" : 30,
+                  "morts" : 25
+               }
+            },
             "mode" : "Hijack",
             "nous" : 80,
-            "numero" : 3
+            "numero" : 3,
+            "source" : "breakingpoint"
          }
       ],
-      "complet" : false,
+      "complet" : true,
       "date" : "2026-12-11"
    },
    "13493" : {
+      "breakingpoint" : 358270,
       "cartes" : [
          {
             "eux" : 250,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 21,
+                  "morts" : 25
+               },
+               "abuzah" : {
+                  "kills" : 15,
+                  "morts" : 26
+               },
+               "drazah" : {
+                  "kills" : 29,
+                  "morts" : 28
+               },
+               "joedeceives" : {
+                  "kills" : 17,
+                  "morts" : 28
+               }
+            },
             "mode" : "Hardpoint",
             "nous" : 183,
-            "numero" : 1
+            "numero" : 1,
+            "source" : "breakingpoint"
          },
          {
             "eux" : 3,
@@ -414,17 +488,36 @@
             "numero" : 5
          }
       ],
-      "complet" : false,
+      "complet" : true,
       "date" : "2026-12-13"
    },
    "13496" : {
+      "breakingpoint" : 358262,
       "cartes" : [
          {
             "eux" : 88,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 26,
+                  "morts" : 16
+               },
+               "abuzah" : {
+                  "kills" : 19,
+                  "morts" : 17
+               },
+               "drazah" : {
+                  "kills" : 25,
+                  "morts" : 14
+               },
+               "joedeceives" : {
+                  "kills" : 20,
+                  "morts" : 14
+               }
+            },
             "mode" : "Hardpoint",
             "nous" : 250,
-            "numero" : 1
+            "numero" : 1,
+            "source" : "breakingpoint"
          },
          {
             "eux" : 6,
@@ -499,44 +592,118 @@
             "numero" : 4
          }
       ],
-      "complet" : false,
+      "complet" : true,
       "date" : "2026-12-12"
    },
    "13498" : {
+      "breakingpoint" : 358265,
       "cartes" : [
          {
             "eux" : 232,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 28,
+                  "morts" : 26
+               },
+               "abuzah" : {
+                  "kills" : 28,
+                  "morts" : 28
+               },
+               "drazah" : {
+                  "kills" : 22,
+                  "morts" : 29
+               },
+               "joedeceives" : {
+                  "kills" : 35,
+                  "morts" : 22
+               }
+            },
             "mode" : "Hardpoint",
             "nous" : 250,
-            "numero" : 1
+            "numero" : 1,
+            "source" : "breakingpoint"
          },
          {
             "eux" : 1,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 6,
+                  "morts" : 2
+               },
+               "abuzah" : {
+                  "kills" : 5,
+                  "morts" : 3
+               },
+               "drazah" : {
+                  "kills" : 6,
+                  "morts" : 2
+               },
+               "joedeceives" : {
+                  "kills" : 10,
+                  "morts" : 2
+               }
+            },
             "mode" : "Search & Destroy",
             "nous" : 6,
-            "numero" : 2
+            "numero" : 2,
+            "source" : "breakingpoint"
          },
          {
             "eux" : 107,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 28,
+                  "morts" : 26
+               },
+               "abuzah" : {
+                  "kills" : 31,
+                  "morts" : 25
+               },
+               "drazah" : {
+                  "kills" : 25,
+                  "morts" : 23
+               },
+               "joedeceives" : {
+                  "kills" : 33,
+                  "morts" : 24
+               }
+            },
             "mode" : "Hijack",
             "nous" : 211,
-            "numero" : 3
+            "numero" : 3,
+            "source" : "breakingpoint"
          }
       ],
-      "complet" : false,
+      "complet" : true,
       "date" : "2026-12-12"
    },
    "13499" : {
+      "breakingpoint" : 358268,
       "cartes" : [
          {
             "eux" : 169,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 26,
+                  "morts" : 16
+               },
+               "abuzah" : {
+                  "kills" : 20,
+                  "morts" : 19
+               },
+               "drazah" : {
+                  "kills" : 25,
+                  "morts" : 20
+               },
+               "joedeceives" : {
+                  "kills" : 23,
+                  "morts" : 17
+               }
+            },
             "mode" : "Hardpoint",
             "nous" : 250,
-            "numero" : 1
+            "numero" : 1,
+            "source" : "breakingpoint"
          },
          {
             "eux" : 6,
@@ -611,17 +778,36 @@
             "numero" : 4
          }
       ],
-      "complet" : false,
+      "complet" : true,
       "date" : "2026-12-13"
    },
    "13500" : {
+      "breakingpoint" : 358269,
       "cartes" : [
          {
             "eux" : 250,
-            "joueurs" : {},
+            "joueurs" : {
+               "04" : {
+                  "kills" : 27,
+                  "morts" : 20
+               },
+               "abuzah" : {
+                  "kills" : 23,
+                  "morts" : 27
+               },
+               "drazah" : {
+                  "kills" : 30,
+                  "morts" : 25
+               },
+               "joedeceives" : {
+                  "kills" : 22,
+                  "morts" : 22
+               }
+            },
             "mode" : "Hardpoint",
             "nous" : 225,
-            "numero" : 1
+            "numero" : 1,
+            "source" : "breakingpoint"
          },
          {
             "eux" : 6,
@@ -720,7 +906,7 @@
             "numero" : 5
          }
       ],
-      "complet" : false,
+      "complet" : true,
       "date" : "2026-12-13"
    }
 }

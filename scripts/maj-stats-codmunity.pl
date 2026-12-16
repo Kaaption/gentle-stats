@@ -30,6 +30,10 @@ my @LISTES  = (
 my $DEPOT  = $ENV{GITHUB_REPOSITORY} || 'Kaaption/gentle-stats';
 my $UA     = "gentle-stats/1.0 (https://github.com/$DEPOT)";
 my $CACHE  = 'data/codmunity-matchs.json';
+
+# Complément breakingpoint.gg (cartes sans stats des joueurs sur codmunity.gg)
+my $BP_EQUIPE     = 743;            # Paris Gentle Mates sur breakingpoint.gg
+my @BP_EVENEMENTS = (1245 .. 1258); # événements CDL de la saison 2027 sur breakingpoint.gg
 my $SORTIE = 'js/stats-call-of-duty.js';
 
 my %MOIS = (January => 1, February => 2, March => 3, April => 4, May => 5, June => 6, July => 7,
@@ -48,6 +52,21 @@ sub telecharger {  # codmunity.gg sert ses pages en markdown sur demande
 }
 
 sub nombre { my $n = shift; $n =~ s/,//g; return $n + 0 }
+
+sub donnees_bp {  # données d'une page breakingpoint.gg (bloc __NEXT_DATA__)
+  my $url = shift;
+  sleep 2;
+  my $html = `curl -sSfL --compressed -A "$UA" "$url"`;
+  die "Échec du téléchargement de $url\n" if $? != 0;
+  my ($json) = $html =~ /<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s or die "$url : données introuvables\n";
+  return decode_json($json)->{props}{pageProps};
+}
+
+sub jours {  # nombre de jours depuis 1970 d'une date année-mois-jour
+  my ($a, $m, $j) = split /-/, shift;
+  $m -= 3; if ($m < 0) { $m += 12; $a-- }
+  return 365 * $a + int($a / 4) - int($a / 100) + int($a / 400) + int((153 * $m + 2) / 5) + $j;
+}
 
 # Lit une page de match : date, puis pour chaque carte le mode, les scores et les stats de nos joueurs
 sub lire_match {
@@ -136,6 +155,7 @@ unless (%trouves) {
 # ---------- Lecture des nouveaux matchs ----------
 # Un match est relu tant qu'une de ses cartes n'a pas de stats (données envoyées en retard).
 my $aujourdhui = do { my @t = gmtime; sprintf '%04d-%02d-%02d', $t[5] + 1900, $t[4] + 1, $t[3] };
+my $limite_bp  = do { my @t = gmtime(time - 10 * 86400); sprintf '%04d-%02d-%02d', $t[5] + 1900, $t[4] + 1, $t[3] };
 for my $id (sort { $a <=> $b } keys %trouves) {
   my $c = $cache->{$id};
   next if $c && ($c->{complet} || $c->{date} lt $DEPUIS);
@@ -157,6 +177,78 @@ for my $id (sort { $a <=> $b } keys %trouves) {
   $cache->{$id} = $match;
   printf "  %s : %s, %d carte(s) sur %d\n", $match->{complet} ? 'compté' : 'incomplet',
          $match->{date}, scalar @jouees, scalar @{ $match->{cartes} };
+}
+
+# ---------- Complément breakingpoint.gg ----------
+# Quand codmunity.gg n'a pas les stats des joueurs d'une carte, on les prend sur breakingpoint.gg.
+# Le match y est retrouvé par sa date (à un jour près) et son score en maps ; on ne réessaie
+# plus 10 jours après le match.
+my @manquants = grep {
+  my $m = $_;
+  !$m->{complet} && $m->{date} ge $DEPUIS && $m->{date} ge $limite_bp
+    && grep { !%{ $_->{joueurs} } } @{ $m->{cartes} }
+} values %$cache;
+
+if (@manquants) {
+  my @bp_matchs;
+  for my $e (@BP_EVENEMENTS) {
+    my $page = eval { donnees_bp("https://www.breakingpoint.gg/events/$e") } or do { warn $@; next };
+    my $chercher;
+    $chercher = sub {
+      my $x = shift;
+      if (ref $x eq 'HASH') {
+        if (defined $x->{id} && exists $x->{team_1_id} && ($x->{status} // '') eq 'complete'
+            && grep { ($_ // 0) == $BP_EQUIPE } $x->{team_1_id}, $x->{team_2_id}) {
+          my $premier = ($x->{team_1_id} // 0) == $BP_EQUIPE;
+          push @bp_matchs, { id => $x->{id}, date => substr($x->{datetime} // '', 0, 10),
+                             nous => $premier ? $x->{team_1_score} : $x->{team_2_score},
+                             eux  => $premier ? $x->{team_2_score} : $x->{team_1_score} };
+        }
+        $chercher->($_) for values %$x;
+      }
+      elsif (ref $x eq 'ARRAY') { $chercher->($_) for @$x }
+    };
+    $chercher->($page);
+  }
+
+  my %utilises = map { $_->{breakingpoint} ? ($_->{breakingpoint} => 1) : () } values %$cache;
+  for my $m (@manquants) {
+    my ($g, $p) = (0, 0);
+    for (@{ $m->{cartes} }) { next unless defined $_->{nous}; $_->{nous} > $_->{eux} ? $g++ : $p++ }
+    # Candidats : même score en maps, à un jour près, pas déjà utilisés ; le plus proche en date d'abord.
+    # Le match retenu doit avoir, carte par carte, le même mode et le même vainqueur.
+    my @candidats = sort { abs(jours($a->{date}) - jours($m->{date})) <=> abs(jours($b->{date}) - jours($m->{date})) }
+                    grep { !$utilises{ $_->{id} } && ($_->{nous} // -1) == $g && ($_->{eux} // -1) == $p
+                           && abs(jours($_->{date}) - jours($m->{date})) <= 1 } @bp_matchs;
+    my ($bp, %cartes_bp);
+    for my $c (@candidats) {
+      my $etat = eval { donnees_bp("https://www.breakingpoint.gg/match/$c->{id}")->{initialMatchState} } or next;
+      my %jeux = map { $_->{game_num} => $_ } @{ $etat->{games} || [] };
+      my $pareil = !grep {
+        my $j = $jeux{ $_->{numero} };
+        !$j || ($j->{modes}{name} // '') ne $_->{mode}
+          || (defined $_->{nous} && (($j->{winner_id} // 0) == $BP_EQUIPE) != ($_->{nous} > $_->{eux}))
+      } @{ $m->{cartes} };
+      if ($pareil) { ($bp, %cartes_bp) = ($c, %jeux); last }
+    }
+    next unless $bp;
+    $utilises{ $bp->{id} } = 1;
+    my $ajout = 0;
+    for my $carte (@{ $m->{cartes} }) {
+      next if %{ $carte->{joueurs} };
+      my $g = $cartes_bp{ $carte->{numero} } or next;
+      next unless ($g->{modes}{name} // '') eq $carte->{mode};
+      my %stats = map { lc($_->{player_tag}) => { kills => $_->{kills} + 0, morts => $_->{deaths} + 0 } }
+                  grep { ($_->{team_id} // 0) == $BP_EQUIPE } @{ $g->{player_stats} || [] };
+      next unless %stats;
+      $carte->{joueurs} = \%stats;
+      $carte->{source}  = 'breakingpoint';
+      $ajout++;
+    }
+    $m->{breakingpoint} = $bp->{id};
+    $m->{complet} = (grep { !%{ $_->{joueurs} } } @{ $m->{cartes} }) ? JSON::PP::false : JSON::PP::true;
+    print "  complété par breakingpoint.gg : $m->{date}, $ajout carte(s) (match $bp->{id})\n";
+  }
 }
 
 # ---------- Totaux ----------
