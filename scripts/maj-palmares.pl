@@ -2,13 +2,15 @@
 # Transforme la réponse de l'API Liquipedia (page "<équipe>/Results")
 # en fichier js/palmares-<jeu>.js, avec uniquement les top 1, 2, 3 et 3-4.
 #
-# Utilisation : perl scripts/maj-palmares.pl resultats.json adresse-de-la-page > js/palmares-<jeu>.js
+# Utilisation : perl scripts/maj-palmares.pl resultats.json adresse-de-la-page [filtre] > js/palmares-<jeu>.js
+#   filtre (facultatif) : ne garder que les tournois dont le nom correspond, ex. "Call of Duty League|Invitational"
 use strict;
 use warnings;
 use JSON::PP;
 
 my $fichier = shift or die "Indique le fichier JSON de Liquipedia\n";
 my $source  = shift // 'https://liquipedia.net/rocketleague/Gentle_Mates/Results';
+my $filtre  = shift;
 open my $fh, '<:raw', $fichier or die "Impossible d'ouvrir $fichier : $!\n";
 my $brut = do { local $/; <$fh> };
 close $fh;
@@ -51,6 +53,7 @@ for my $ligne (split /<tr\b/, $html) {
   my @liens = $ligne =~ /<td[^>]*data-sort-value="[^"]*"><a [^>]*>([^<]+)<\/a><\/td>/g;
   next unless @liens >= 2;
   my $tournoi = texte($liens[-1]);
+  next if defined $filtre && length $filtre && $tournoi !~ /$filtre/i;
 
   my ($a, $m, $j) = split /-/, $date;
   push @resultats, {

@@ -40,13 +40,15 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: |
-          # une ligne par jeu : wiki Liquipedia, page de l'équipe, fichier du site
+          # une ligne par jeu : wiki Liquipedia, page de l'équipe, fichier du site,
+          # puis (facultatif) le filtre des tournois gardés
           equipes="
-          rocketleague Gentle_Mates    js/palmares-rocket-league.js
-          valorant     Gentle_Mates_GC js/palmares-valorant-gc.js
+          rocketleague Gentle_Mates       js/palmares-rocket-league.js
+          valorant     Gentle_Mates_GC    js/palmares-valorant-gc.js
+          callofduty   Paris_Gentle_Mates js/palmares-call-of-duty.js  Call of Duty League|Invitational
           "
           premier=1
-          echo "$equipes" | while read -r wiki page fichier; do
+          echo "$equipes" | while read -r wiki page fichier filtre; do
             [ -z "$wiki" ] && continue
             # Liquipedia demande 30 s entre deux requêtes "parse"
             [ "$premier" = 1 ] || sleep 30
@@ -55,7 +57,7 @@ jobs:
               -A "gentle-stats/1.0 (https://github.com/${{ github.repository }})" \
               "https://liquipedia.net/$wiki/api.php?action=parse&page=$page/Results&prop=text&format=json&formatversion=2" \
               -o "$RUNNER_TEMP/resultats.json"
-            perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" "https://liquipedia.net/$wiki/$page/Results" > "$RUNNER_TEMP/palmares.js"
+            perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" "https://liquipedia.net/$wiki/$page/Results" "$filtre" > "$RUNNER_TEMP/palmares.js"
             mv "$RUNNER_TEMP/palmares.js" "$fichier"
           done
 

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Call of Duty – Gentle Stats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gentle Stats</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+
+        <div class="has-dropdown">
+          <a href="#" class="active" aria-haspopup="true">Jeux</a>
+          <ul class="dropdown">
+            <li><a href="call-of-duty.html">Call of Duty</a></li>
+            <li><a href="rocket-league.html">Rocket League</a></li>
+            <li><a href="valorant.html">Valorant</a></li>
+            <li><a href="valorant-gc.html">Valorant GC</a></li>
+          </ul>
+        </div>
+
+        <a href="#">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>Call of Duty</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container roster">
+
+        <div class="roster-block">
+          <h2>Joueurs</h2>
+          <div class="cards">
+          <figure class="card">
+            <img src="img/call-of-duty/joedeceives.jpg" alt="JoeDeceives" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+            <figcaption>JoeDeceives</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="img/call-of-duty/abuzah.jpg" alt="Abuzah" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+            <figcaption>Abuzah</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="img/call-of-duty/drazah.jpg" alt="Drazah" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+            <figcaption>Drazah</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="img/call-of-duty/04.jpg" alt="04" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+            <figcaption>04</figcaption>
+          </figure>
+          </div>
+        </div>
+
+        <div class="roster-block">
+          <h2>Coachs</h2>
+          <div class="cards">
+          <figure class="card">
+            <img src="img/call-of-duty/sender.jpg" alt="Sender" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+            <figcaption>Sender</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="img/call-of-duty/rambo.jpg" alt="Rambo" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+            <figcaption>Rambo</figcaption>
+          </figure>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Palmarès</h2>
+
+        <h3 id="titre-saison">Saison 2026/2027</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-saison"></tbody>
+          </table>
+        </div>
+
+        <h3>Saisons précédentes</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-precedents"></tbody>
+          </table>
+        </div>
+
+        <p class="source">Source : <a href="https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results">Liquipedia</a> (CC-BY-SA 3.0), mis à jour chaque jour.<br>
+          Palmarès de Paris Gentle Mates uniquement : les résultats des Los Angeles Guerrillas M8 ne sont pas pris en compte.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/palmares-call-of-duty.js"></script>
+  <script src="js/palmares.js"></script>
+
+</body>
+</html>
