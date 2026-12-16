@@ -65,7 +65,7 @@ jobs:
         continue-on-error: true
         run: perl scripts/maj-stats.pl
 
-      - name: Mettre à jour les stats des joueuses Valorant GC depuis VLR.gg
+      - name: Mettre à jour les stats Valorant et Valorant GC depuis VLR.gg
         id: stats_vlr
         if: github.event_name != 'push'
         continue-on-error: true
@@ -102,5 +102,5 @@ jobs:
         run: |
           echo "Palmarès (Liquipedia) : ${{ needs.preparation.outputs.palmares }}"
           echo "Stats (sarpbc.org) : ${{ needs.preparation.outputs.stats }}"
-          echo "Stats Valorant GC (VLR.gg) : ${{ needs.preparation.outputs.stats_vlr }}"
+          echo "Stats Valorant (VLR.gg) : ${{ needs.preparation.outputs.stats_vlr }}"
           exit 1

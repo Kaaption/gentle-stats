@@ -1,5 +1,5 @@
 // Fichier généré automatiquement depuis VLR.gg : ne pas modifier à la main.
-// Réglages (joueuses, tournois comptés) : scripts/maj-stats-vlr.pl
+// Réglages (joueurs, tournois comptés, date de départ) : scripts/maj-stats-vlr.pl
 const STATS = {
   berryx: {"agents":{"Jett":8,"Neon":61,"Phoenix":7,"Raze":21,"Yoru":11},"assists":405,"hs":32.4,"kills":1859,"matchs":41,"part_assists":13.2,"part_kills":22.7},
   marti: {"agents":{"Breach":22,"Kayo":4,"Phoenix":34,"Raze":8,"Tejo":4,"Viper":6,"Yoru":30},"assists":761,"hs":27.7,"kills":1722,"matchs":41,"part_assists":24.8,"part_kills":21.1},

@@ -480,3 +480,8 @@ a {
   border: 1px solid rgba(0, 0, 0, 0.25); /* pour voir le bord blanc du drapeau français */
   border-radius: 0.25rem;
 }
+
+.agents-vide {
+  margin-top: 1rem;
+  font-style: italic;
+}
