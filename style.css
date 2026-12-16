@@ -300,20 +300,35 @@ a {
 }
 
 .socials a {
-  display: block;
-  padding: 0.6rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1.5rem 0.6rem 1.1rem;
   font-weight: 700;
+  color: var(--white);
   text-decoration: none;
-  background: var(--pink);
-  border: 3px solid var(--pink);
+  background: var(--black);
+  border: 3px solid transparent;
   border-radius: 999px;
-  transition: border-color 0.15s;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.socials a img {
+  width: 1.4rem;
+  height: 1.4rem;
 }
 
 .socials a:hover,
 .socials a:focus-visible {
-  border-color: var(--black);
+  transform: translateY(-2px);
+  border-color: var(--pink);
 }
+
+/* couleur de chaque réseau */
+.socials .social-youtube   { background: #ff0000; }
+.socials .social-twitch    { background: #9146ff; }
+.socials .social-x         { background: #000000; }
+.socials .social-instagram { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4); }
 
 .stats {
   display: grid;
@@ -414,4 +429,20 @@ a {
 .palmares th:last-child {
   width: 9rem;
   white-space: nowrap;
+}
+/* drapeau de nationalité sous le nom du joueur */
+/* plusieurs drapeaux (double nationalité) : côte à côte */
+.player-flags {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.player-id .player-flag {
+  display: block;
+  width: 2.4rem;
+  height: 1.6rem;
+  border: 1px solid rgba(0, 0, 0, 0.25); /* pour voir le bord blanc du drapeau français */
+  border-radius: 0.25rem;
 }

@@ -29,6 +29,7 @@ jobs:
     outputs:
       palmares: ${{ steps.palmares.outcome }}
       stats: ${{ steps.stats.outcome }}
+      stats_vlr: ${{ steps.stats_vlr.outcome }}
     steps:
       - uses: actions/checkout@v7
 
@@ -42,6 +43,7 @@ jobs:
           # une ligne par jeu : wiki Liquipedia, page de l'équipe, fichier du site
           equipes="
           rocketleague Gentle_Mates    js/palmares-rocket-league.js
+          valorant     Gentle_Mates_GC js/palmares-valorant-gc.js
           "
           premier=1
           echo "$equipes" | while read -r wiki page fichier; do
@@ -63,13 +65,19 @@ jobs:
         continue-on-error: true
         run: perl scripts/maj-stats.pl
 
+      - name: Mettre à jour les stats des joueuses Valorant GC depuis VLR.gg
+        id: stats_vlr
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: perl scripts/maj-stats-vlr.pl
+
       - name: Enregistrer les données si elles ont changé
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add js/palmares-*.js js/stats-rocket-league.js data/sarpbc-matchs.json
-          git diff --cached --quiet || (git commit -m "Rocket League : mise à jour du palmarès et des stats" && git push)
+          git add js/palmares-*.js js/stats-*.js data/*-matchs.json
+          git diff --cached --quiet || (git commit -m "Mise à jour automatique des palmarès et des stats" && git push)
 
       - uses: actions/configure-pages@v6
 
@@ -90,8 +98,9 @@ jobs:
 
       # Le site est publié, mais la tâche passe au rouge pour signaler la source en échec.
       - name: Signaler une mise à jour échouée
-        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure'
+        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure' || needs.preparation.outputs.stats_vlr == 'failure'
         run: |
           echo "Palmarès (Liquipedia) : ${{ needs.preparation.outputs.palmares }}"
           echo "Stats (sarpbc.org) : ${{ needs.preparation.outputs.stats }}"
+          echo "Stats Valorant GC (VLR.gg) : ${{ needs.preparation.outputs.stats_vlr }}"
           exit 1

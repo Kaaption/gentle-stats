@@ -1,0 +1,1288 @@
+{
+   "607642" : {
+      "compte" : true,
+      "date" : "2026-01-27",
+      "equipe" : {
+         "assists" : 50,
+         "kills" : 142
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 4,
+            "hs" : 28,
+            "kills" : 46
+         },
+         "marti" : {
+            "assists" : 8,
+            "hs" : 26,
+            "kills" : 31
+         },
+         "nami" : {
+            "assists" : 12,
+            "hs" : 32,
+            "kills" : 19
+         },
+         "wens" : {
+            "assists" : 9,
+            "hs" : 36,
+            "kills" : 22
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "607646" : {
+      "compte" : true,
+      "date" : "2026-01-28",
+      "equipe" : {
+         "assists" : 73,
+         "kills" : 208
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 11,
+            "hs" : 25,
+            "kills" : 39
+         },
+         "marti" : {
+            "assists" : 19,
+            "hs" : 32,
+            "kills" : 43
+         },
+         "nami" : {
+            "assists" : 18,
+            "hs" : 31,
+            "kills" : 46
+         },
+         "wens" : {
+            "assists" : 8,
+            "hs" : 36,
+            "kills" : 44
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "607651" : {
+      "compte" : true,
+      "date" : "2026-01-29",
+      "equipe" : {
+         "assists" : 58,
+         "kills" : 157
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 12,
+            "hs" : 34,
+            "kills" : 33
+         },
+         "marti" : {
+            "assists" : 12,
+            "hs" : 36,
+            "kills" : 42
+         },
+         "nami" : {
+            "assists" : 18,
+            "hs" : 52,
+            "kills" : 31
+         },
+         "wens" : {
+            "assists" : 12,
+            "hs" : 36,
+            "kills" : 30
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "607655" : {
+      "compte" : true,
+      "date" : "2026-02-02",
+      "equipe" : {
+         "assists" : 59,
+         "kills" : 187
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 3,
+            "hs" : 31,
+            "kills" : 46
+         },
+         "marti" : {
+            "assists" : 14,
+            "hs" : 22,
+            "kills" : 37
+         },
+         "nami" : {
+            "assists" : 12,
+            "hs" : 47,
+            "kills" : 37
+         },
+         "wens" : {
+            "assists" : 16,
+            "hs" : 40,
+            "kills" : 30
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "607659" : {
+      "compte" : true,
+      "date" : "2026-02-03",
+      "equipe" : {
+         "assists" : 65,
+         "kills" : 192
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 6,
+            "hs" : 33,
+            "kills" : 53
+         },
+         "marti" : {
+            "assists" : 13,
+            "hs" : 21,
+            "kills" : 35
+         },
+         "nami" : {
+            "assists" : 21,
+            "hs" : 33,
+            "kills" : 36
+         },
+         "wens" : {
+            "assists" : 13,
+            "hs" : 37,
+            "kills" : 31
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "607667" : {
+      "compte" : true,
+      "date" : "2026-02-05",
+      "equipe" : {
+         "assists" : 88,
+         "kills" : 211
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 16,
+            "hs" : 38,
+            "kills" : 41
+         },
+         "marti" : {
+            "assists" : 20,
+            "hs" : 17,
+            "kills" : 38
+         },
+         "nami" : {
+            "assists" : 25,
+            "hs" : 31,
+            "kills" : 46
+         },
+         "wens" : {
+            "assists" : 7,
+            "hs" : 44,
+            "kills" : 46
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "607673" : {
+      "compte" : true,
+      "date" : "2026-02-09",
+      "equipe" : {
+         "assists" : 64,
+         "kills" : 164
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 6,
+            "hs" : 35,
+            "kills" : 37
+         },
+         "marti" : {
+            "assists" : 13,
+            "hs" : 28,
+            "kills" : 32
+         },
+         "nami" : {
+            "assists" : 20,
+            "hs" : 32,
+            "kills" : 34
+         },
+         "wens" : {
+            "assists" : 10,
+            "hs" : 32,
+            "kills" : 25
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "607677" : {
+      "compte" : true,
+      "date" : "2026-02-10",
+      "equipe" : {
+         "assists" : 89,
+         "kills" : 211
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 15,
+            "hs" : 27,
+            "kills" : 54
+         },
+         "marti" : {
+            "assists" : 19,
+            "hs" : 21,
+            "kills" : 40
+         },
+         "nami" : {
+            "assists" : 25,
+            "hs" : 34,
+            "kills" : 30
+         },
+         "wens" : {
+            "assists" : 12,
+            "hs" : 32,
+            "kills" : 41
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "607686" : {
+      "compte" : true,
+      "date" : "2026-02-12",
+      "equipe" : {
+         "assists" : 67,
+         "kills" : 227
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 7,
+            "hs" : 39,
+            "kills" : 50
+         },
+         "marti" : {
+            "assists" : 12,
+            "hs" : 23,
+            "kills" : 44
+         },
+         "nami" : {
+            "assists" : 19,
+            "hs" : 35,
+            "kills" : 56
+         },
+         "wens" : {
+            "assists" : 13,
+            "hs" : 32,
+            "kills" : 36
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "625800" : {
+      "compte" : true,
+      "date" : "2026-02-19",
+      "equipe" : {
+         "assists" : 42,
+         "kills" : 151
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 5,
+            "hs" : 32,
+            "kills" : 39
+         },
+         "marti" : {
+            "assists" : 10,
+            "hs" : 31,
+            "kills" : 27
+         },
+         "nami" : {
+            "assists" : 10,
+            "hs" : 35,
+            "kills" : 28
+         },
+         "wens" : {
+            "assists" : 8,
+            "hs" : 50,
+            "kills" : 22
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "625801" : {
+      "compte" : true,
+      "date" : "2026-02-20",
+      "equipe" : {
+         "assists" : 76,
+         "kills" : 242
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 9,
+            "hs" : 29,
+            "kills" : 59
+         },
+         "marti" : {
+            "assists" : 10,
+            "hs" : 29,
+            "kills" : 59
+         },
+         "nami" : {
+            "assists" : 26,
+            "hs" : 48,
+            "kills" : 45
+         },
+         "wens" : {
+            "assists" : 10,
+            "hs" : 40,
+            "kills" : 39
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "625802" : {
+      "compte" : true,
+      "date" : "2026-02-22",
+      "equipe" : {
+         "assists" : 89,
+         "kills" : 244
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 16,
+            "hs" : 32,
+            "kills" : 60
+         },
+         "marti" : {
+            "assists" : 18,
+            "hs" : 23,
+            "kills" : 52
+         },
+         "nami" : {
+            "assists" : 21,
+            "hs" : 37,
+            "kills" : 51
+         },
+         "wens" : {
+            "assists" : 13,
+            "hs" : 36,
+            "kills" : 48
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 1"
+   },
+   "664308" : {
+      "compte" : true,
+      "date" : "2026-04-27",
+      "equipe" : {
+         "assists" : 59,
+         "kills" : 161
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 7,
+            "hs" : 25,
+            "kills" : 33
+         },
+         "marti" : {
+            "assists" : 23,
+            "hs" : 26,
+            "kills" : 29
+         },
+         "nami" : {
+            "assists" : 12,
+            "hs" : 37,
+            "kills" : 29
+         },
+         "wens" : {
+            "assists" : 9,
+            "hs" : 44,
+            "kills" : 28
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "664314" : {
+      "compte" : true,
+      "date" : "2026-04-29",
+      "equipe" : {
+         "assists" : 57,
+         "kills" : 159
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 11,
+            "hs" : 28,
+            "kills" : 25
+         },
+         "marti" : {
+            "assists" : 10,
+            "hs" : 32,
+            "kills" : 35
+         },
+         "nami" : {
+            "assists" : 17,
+            "hs" : 30,
+            "kills" : 36
+         },
+         "wens" : {
+            "assists" : 9,
+            "hs" : 32,
+            "kills" : 32
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "664318" : {
+      "compte" : true,
+      "date" : "2026-04-30",
+      "equipe" : {
+         "assists" : 98,
+         "kills" : 222
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 8,
+            "hs" : 32,
+            "kills" : 44
+         },
+         "marti" : {
+            "assists" : 22,
+            "hs" : 27,
+            "kills" : 45
+         },
+         "nami" : {
+            "assists" : 25,
+            "hs" : 35,
+            "kills" : 52
+         },
+         "wens" : {
+            "assists" : 16,
+            "hs" : 31,
+            "kills" : 50
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "666215" : {
+      "compte" : true,
+      "date" : "2026-05-04",
+      "equipe" : {
+         "assists" : 80,
+         "kills" : 198
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 9,
+            "hs" : 31,
+            "kills" : 41
+         },
+         "marti" : {
+            "assists" : 24,
+            "hs" : 28,
+            "kills" : 41
+         },
+         "nami" : {
+            "assists" : 22,
+            "hs" : 30,
+            "kills" : 46
+         },
+         "wens" : {
+            "assists" : 10,
+            "hs" : 30,
+            "kills" : 35
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "666224" : {
+      "compte" : true,
+      "date" : "2026-05-06",
+      "equipe" : {
+         "assists" : 61,
+         "kills" : 142
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 9,
+            "hs" : 15,
+            "kills" : 34
+         },
+         "marti" : {
+            "assists" : 17,
+            "hs" : 26,
+            "kills" : 26
+         },
+         "nami" : {
+            "assists" : 12,
+            "hs" : 25,
+            "kills" : 24
+         },
+         "wens" : {
+            "assists" : 5,
+            "hs" : 43,
+            "kills" : 33
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "666227" : {
+      "compte" : true,
+      "date" : "2026-05-07",
+      "equipe" : {
+         "assists" : 96,
+         "kills" : 242
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 9,
+            "hs" : 32,
+            "kills" : 50
+         },
+         "marti" : {
+            "assists" : 29,
+            "hs" : 28,
+            "kills" : 52
+         },
+         "nami" : {
+            "assists" : 19,
+            "hs" : 33,
+            "kills" : 48
+         },
+         "wens" : {
+            "assists" : 12,
+            "hs" : 30,
+            "kills" : 49
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "671702" : {
+      "compte" : true,
+      "date" : "2026-05-11",
+      "equipe" : {
+         "assists" : 104,
+         "kills" : 247
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 15,
+            "hs" : 30,
+            "kills" : 68
+         },
+         "marti" : {
+            "assists" : 38,
+            "hs" : 23,
+            "kills" : 50
+         },
+         "nami" : {
+            "assists" : 16,
+            "hs" : 28,
+            "kills" : 56
+         },
+         "wens" : {
+            "assists" : 16,
+            "hs" : 29,
+            "kills" : 39
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "671708" : {
+      "compte" : true,
+      "date" : "2026-05-13",
+      "equipe" : {
+         "assists" : 64,
+         "kills" : 189
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 10,
+            "hs" : 35,
+            "kills" : 37
+         },
+         "marti" : {
+            "assists" : 17,
+            "hs" : 30,
+            "kills" : 43
+         },
+         "nami" : {
+            "assists" : 18,
+            "hs" : 31,
+            "kills" : 39
+         },
+         "wens" : {
+            "assists" : 9,
+            "hs" : 24,
+            "kills" : 36
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "671714" : {
+      "compte" : true,
+      "date" : "2026-05-14",
+      "equipe" : {
+         "assists" : 107,
+         "kills" : 281
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 12,
+            "hs" : 27,
+            "kills" : 58
+         },
+         "marti" : {
+            "assists" : 39,
+            "hs" : 33,
+            "kills" : 61
+         },
+         "nami" : {
+            "assists" : 24,
+            "hs" : 32,
+            "kills" : 45
+         },
+         "wens" : {
+            "assists" : 17,
+            "hs" : 31,
+            "kills" : 55
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "680955" : {
+      "compte" : true,
+      "date" : "2026-05-21",
+      "equipe" : {
+         "assists" : 78,
+         "kills" : 212
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 13,
+            "hs" : 30,
+            "kills" : 42
+         },
+         "marti" : {
+            "assists" : 18,
+            "hs" : 34,
+            "kills" : 56
+         },
+         "nami" : {
+            "assists" : 21,
+            "hs" : 28,
+            "kills" : 32
+         },
+         "wens" : {
+            "assists" : 8,
+            "hs" : 42,
+            "kills" : 46
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "680957" : {
+      "compte" : true,
+      "date" : "2026-05-22",
+      "equipe" : {
+         "assists" : 66,
+         "kills" : 155
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 5,
+            "hs" : 25,
+            "kills" : 34
+         },
+         "marti" : {
+            "assists" : 23,
+            "hs" : 29,
+            "kills" : 27
+         },
+         "nami" : {
+            "assists" : 20,
+            "hs" : 42,
+            "kills" : 36
+         },
+         "wens" : {
+            "assists" : 8,
+            "hs" : 36,
+            "kills" : 29
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "680958" : {
+      "compte" : true,
+      "date" : "2026-05-24",
+      "equipe" : {
+         "assists" : 86,
+         "kills" : 208
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 9,
+            "hs" : 27,
+            "kills" : 52
+         },
+         "marti" : {
+            "assists" : 26,
+            "hs" : 22,
+            "kills" : 39
+         },
+         "nami" : {
+            "assists" : 20,
+            "hs" : 30,
+            "kills" : 46
+         },
+         "wens" : {
+            "assists" : 13,
+            "hs" : 27,
+            "kills" : 40
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 2"
+   },
+   "715874" : {
+      "compte" : true,
+      "date" : "2026-07-20",
+      "equipe" : {
+         "assists" : 63,
+         "kills" : 177
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 8,
+            "hs" : 35,
+            "kills" : 38
+         },
+         "marti" : {
+            "assists" : 20,
+            "hs" : 37,
+            "kills" : 43
+         },
+         "nami" : {
+            "assists" : 11,
+            "hs" : 33,
+            "kills" : 33
+         },
+         "wens" : {
+            "assists" : 10,
+            "hs" : 32,
+            "kills" : 35
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "715880" : {
+      "compte" : true,
+      "date" : "2026-07-21",
+      "equipe" : {
+         "assists" : 74,
+         "kills" : 155
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 9,
+            "hs" : 33,
+            "kills" : 25
+         },
+         "marti" : {
+            "assists" : 12,
+            "hs" : 35,
+            "kills" : 36
+         },
+         "nami" : {
+            "assists" : 24,
+            "hs" : 36,
+            "kills" : 34
+         },
+         "wens" : {
+            "assists" : 13,
+            "hs" : 33,
+            "kills" : 29
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "715885" : {
+      "compte" : true,
+      "date" : "2026-07-23",
+      "equipe" : {
+         "assists" : 74,
+         "kills" : 157
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 9,
+            "hs" : 48,
+            "kills" : 38
+         },
+         "marti" : {
+            "assists" : 21,
+            "hs" : 37,
+            "kills" : 39
+         },
+         "nami" : {
+            "assists" : 15,
+            "hs" : 31,
+            "kills" : 37
+         },
+         "wens" : {
+            "assists" : 10,
+            "hs" : 28,
+            "kills" : 22
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "716578" : {
+      "compte" : true,
+      "date" : "2026-07-27",
+      "equipe" : {
+         "assists" : 56,
+         "kills" : 145
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 3,
+            "hs" : 34,
+            "kills" : 39
+         },
+         "marti" : {
+            "assists" : 13,
+            "hs" : 24,
+            "kills" : 31
+         },
+         "nami" : {
+            "assists" : 14,
+            "hs" : 52,
+            "kills" : 24
+         },
+         "wens" : {
+            "assists" : 10,
+            "hs" : 23,
+            "kills" : 26
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "716586" : {
+      "compte" : true,
+      "date" : "2026-07-29",
+      "equipe" : {
+         "assists" : 63,
+         "kills" : 163
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 6,
+            "hs" : 38,
+            "kills" : 36
+         },
+         "marti" : {
+            "assists" : 16,
+            "hs" : 20,
+            "kills" : 29
+         },
+         "nami" : {
+            "assists" : 17,
+            "hs" : 40,
+            "kills" : 27
+         },
+         "wens" : {
+            "assists" : 7,
+            "hs" : 33,
+            "kills" : 37
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "716590" : {
+      "compte" : true,
+      "date" : "2026-07-30",
+      "equipe" : {
+         "assists" : 68,
+         "kills" : 166
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 6,
+            "hs" : 28,
+            "kills" : 47
+         },
+         "marti" : {
+            "assists" : 18,
+            "hs" : 33,
+            "kills" : 42
+         },
+         "nami" : {
+            "assists" : 18,
+            "hs" : 31,
+            "kills" : 34
+         },
+         "wens" : {
+            "assists" : 10,
+            "hs" : 28,
+            "kills" : 29
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "716623" : {
+      "compte" : true,
+      "date" : "2026-08-03",
+      "equipe" : {
+         "assists" : 76,
+         "kills" : 245
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 10,
+            "hs" : 39,
+            "kills" : 55
+         },
+         "marti" : {
+            "assists" : 20,
+            "hs" : 29,
+            "kills" : 48
+         },
+         "nami" : {
+            "assists" : 19,
+            "hs" : 35,
+            "kills" : 47
+         },
+         "wens" : {
+            "assists" : 15,
+            "hs" : 34,
+            "kills" : 53
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "716632" : {
+      "compte" : true,
+      "date" : "2026-08-05",
+      "equipe" : {
+         "assists" : 60,
+         "kills" : 131
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 8,
+            "hs" : 37,
+            "kills" : 40
+         },
+         "marti" : {
+            "assists" : 8,
+            "hs" : 25,
+            "kills" : 21
+         },
+         "nami" : {
+            "assists" : 23,
+            "hs" : 20,
+            "kills" : 18
+         },
+         "wens" : {
+            "assists" : 8,
+            "hs" : 36,
+            "kills" : 21
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "716636" : {
+      "compte" : true,
+      "date" : "2026-08-06",
+      "equipe" : {
+         "assists" : 54,
+         "kills" : 140
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 11,
+            "hs" : 42,
+            "kills" : 28
+         },
+         "marti" : {
+            "assists" : 11,
+            "hs" : 27,
+            "kills" : 25
+         },
+         "wens" : {
+            "assists" : 7,
+            "hs" : 35,
+            "kills" : 33
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "732787" : {
+      "compte" : true,
+      "date" : "2026-08-13",
+      "equipe" : {
+         "assists" : 77,
+         "kills" : 228
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 13,
+            "hs" : 39,
+            "kills" : 71
+         },
+         "marti" : {
+            "assists" : 18,
+            "hs" : 31,
+            "kills" : 48
+         },
+         "nami" : {
+            "assists" : 22,
+            "hs" : 31,
+            "kills" : 43
+         },
+         "wens" : {
+            "assists" : 9,
+            "hs" : 21,
+            "kills" : 31
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "732790" : {
+      "compte" : true,
+      "date" : "2026-08-16",
+      "equipe" : {
+         "assists" : 74,
+         "kills" : 234
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 16,
+            "hs" : 35,
+            "kills" : 60
+         },
+         "marti" : {
+            "assists" : 15,
+            "hs" : 26,
+            "kills" : 39
+         },
+         "nami" : {
+            "assists" : 19,
+            "hs" : 30,
+            "kills" : 43
+         },
+         "wens" : {
+            "assists" : 7,
+            "hs" : 27,
+            "kills" : 52
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "732792" : {
+      "compte" : true,
+      "date" : "2026-08-18",
+      "equipe" : {
+         "assists" : 80,
+         "kills" : 213
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 9,
+            "hs" : 33,
+            "kills" : 53
+         },
+         "marti" : {
+            "assists" : 27,
+            "hs" : 23,
+            "kills" : 42
+         },
+         "nami" : {
+            "assists" : 19,
+            "hs" : 40,
+            "kills" : 50
+         },
+         "wens" : {
+            "assists" : 11,
+            "hs" : 35,
+            "kills" : 43
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "732793" : {
+      "compte" : true,
+      "date" : "2026-08-30",
+      "equipe" : {
+         "assists" : 117,
+         "kills" : 336
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 21,
+            "hs" : 39,
+            "kills" : 71
+         },
+         "marti" : {
+            "assists" : 18,
+            "hs" : 32,
+            "kills" : 88
+         },
+         "nami" : {
+            "assists" : 34,
+            "hs" : 36,
+            "kills" : 75
+         },
+         "wens" : {
+            "assists" : 22,
+            "hs" : 28,
+            "kills" : 53
+         }
+      },
+      "tournoi" : "Game Changers 2026: EMEA Stage 3"
+   },
+   "773430" : {
+      "compte" : true,
+      "date" : "2026-10-23",
+      "equipe" : {
+         "assists" : 52,
+         "kills" : 163
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 10,
+            "hs" : 28,
+            "kills" : 26
+         },
+         "marti" : {
+            "assists" : 8,
+            "hs" : 20,
+            "kills" : 34
+         },
+         "nami" : {
+            "assists" : 13,
+            "hs" : 35,
+            "kills" : 21
+         },
+         "safiaa" : {
+            "assists" : 9,
+            "hs" : 38,
+            "kills" : 25
+         },
+         "wens" : {
+            "assists" : 12,
+            "hs" : 32,
+            "kills" : 57
+         }
+      },
+      "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
+   },
+   "773433" : {
+      "compte" : true,
+      "date" : "2026-10-27",
+      "equipe" : {
+         "assists" : 84,
+         "kills" : 165
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 12,
+            "hs" : 31,
+            "kills" : 28
+         },
+         "marti" : {
+            "assists" : 24,
+            "hs" : 26,
+            "kills" : 43
+         },
+         "nami" : {
+            "assists" : 27,
+            "hs" : 28,
+            "kills" : 34
+         },
+         "safiaa" : {
+            "assists" : 14,
+            "hs" : 40,
+            "kills" : 37
+         },
+         "wens" : {
+            "assists" : 7,
+            "hs" : 40,
+            "kills" : 23
+         }
+      },
+      "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
+   },
+   "773435" : {
+      "compte" : true,
+      "date" : "2026-10-30",
+      "equipe" : {
+         "assists" : 89,
+         "kills" : 239
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 10,
+            "hs" : 35,
+            "kills" : 53
+         },
+         "marti" : {
+            "assists" : 18,
+            "hs" : 36,
+            "kills" : 58
+         },
+         "nami" : {
+            "assists" : 21,
+            "hs" : 34,
+            "kills" : 56
+         },
+         "safiaa" : {
+            "assists" : 23,
+            "hs" : 28,
+            "kills" : 38
+         },
+         "wens" : {
+            "assists" : 17,
+            "hs" : 28,
+            "kills" : 34
+         }
+      },
+      "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
+   },
+   "773436" : {
+      "compte" : true,
+      "date" : "2026-11-01",
+      "equipe" : {
+         "assists" : 136,
+         "kills" : 370
+      },
+      "joueuses" : {
+         "berryx" : {
+            "assists" : 17,
+            "hs" : 36,
+            "kills" : 76
+         },
+         "marti" : {
+            "assists" : 40,
+            "hs" : 27,
+            "kills" : 72
+         },
+         "nami" : {
+            "assists" : 36,
+            "hs" : 32,
+            "kills" : 65
+         },
+         "safiaa" : {
+            "assists" : 28,
+            "hs" : 36,
+            "kills" : 76
+         },
+         "wens" : {
+            "assists" : 15,
+            "hs" : 34,
+            "kills" : 81
+         }
+      },
+      "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
+   }
+}

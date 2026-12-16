@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="30" height="20">
+  <defs>
+    <mask id="croissant">
+      <rect width="900" height="600" fill="#FFFFFF"/>
+      <circle cx="487.5" cy="300" r="120" fill="#000000"/>
+    </mask>
+  </defs>
+  <rect width="450" height="600" fill="#006233"/>
+  <rect width="450" height="600" x="450" fill="#FFFFFF"/>
+  <circle cx="450" cy="300" r="150" fill="#D21034" mask="url(#croissant)"/>
+  <polygon points="443.0,300.0 494.8,283.2 494.8,228.7 526.9,272.8 578.7,255.9 546.6,300.0 578.7,344.1 526.9,327.2 494.8,371.3 494.8,316.8" fill="#D21034"/>
+</svg>
