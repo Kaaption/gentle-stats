@@ -1,5 +1,6 @@
 {
    "607642" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-01-27",
       "equipe" : {
@@ -8,21 +9,37 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Yoru" : 1
+            },
             "assists" : 4,
             "hs" : 28,
             "kills" : 46
          },
          "marti" : {
+            "agents" : {
+               "Tejo" : 1,
+               "Yoru" : 1
+            },
             "assists" : 8,
             "hs" : 26,
             "kills" : 31
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 1
+            },
             "assists" : 12,
             "hs" : 32,
             "kills" : 19
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Viper" : 1
+            },
             "assists" : 9,
             "hs" : 36,
             "kills" : 22
@@ -31,6 +48,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607646" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-01-28",
       "equipe" : {
@@ -39,21 +57,39 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Raze" : 1,
+               "Yoru" : 1
+            },
             "assists" : 11,
             "hs" : 25,
             "kills" : 39
          },
          "marti" : {
+            "agents" : {
+               "Viper" : 1,
+               "Yoru" : 2
+            },
             "assists" : 19,
             "hs" : 32,
             "kills" : 43
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 2,
+               "Omen" : 1
+            },
             "assists" : 18,
             "hs" : 31,
             "kills" : 46
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Killjoy" : 1,
+               "Viper" : 1
+            },
             "assists" : 8,
             "hs" : 36,
             "kills" : 44
@@ -62,6 +98,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607651" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-01-29",
       "equipe" : {
@@ -70,21 +107,35 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Yoru" : 2
+            },
             "assists" : 12,
             "hs" : 34,
             "kills" : 33
          },
          "marti" : {
+            "agents" : {
+               "Tejo" : 1,
+               "Viper" : 1
+            },
             "assists" : 12,
             "hs" : 36,
             "kills" : 42
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 2
+            },
             "assists" : 18,
             "hs" : 52,
             "kills" : 31
          },
          "wens" : {
+            "agents" : {
+               "Killjoy" : 1,
+               "Viper" : 1
+            },
             "assists" : 12,
             "hs" : 36,
             "kills" : 30
@@ -93,6 +144,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607655" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-02-02",
       "equipe" : {
@@ -101,21 +153,38 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Raze" : 1,
+               "Yoru" : 2
+            },
             "assists" : 3,
             "hs" : 31,
             "kills" : 46
          },
          "marti" : {
+            "agents" : {
+               "Phoenix" : 1,
+               "Tejo" : 1,
+               "Yoru" : 1
+            },
             "assists" : 14,
             "hs" : 22,
             "kills" : 37
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 2
+            },
             "assists" : 12,
             "hs" : 47,
             "kills" : 37
          },
          "wens" : {
+            "agents" : {
+               "Omen" : 1,
+               "Viper" : 2
+            },
             "assists" : 16,
             "hs" : 40,
             "kills" : 30
@@ -124,6 +193,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607659" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-02-03",
       "equipe" : {
@@ -132,21 +202,35 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Raze" : 1
+            },
             "assists" : 6,
             "hs" : 33,
             "kills" : 53
          },
          "marti" : {
+            "agents" : {
+               "Yoru" : 2
+            },
             "assists" : 13,
             "hs" : 21,
             "kills" : 35
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 1
+            },
             "assists" : 21,
             "hs" : 33,
             "kills" : 36
          },
          "wens" : {
+            "agents" : {
+               "Viper" : 2
+            },
             "assists" : 13,
             "hs" : 37,
             "kills" : 31
@@ -155,6 +239,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607667" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-02-05",
       "equipe" : {
@@ -163,21 +248,37 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Yoru" : 1
+            },
             "assists" : 16,
             "hs" : 38,
             "kills" : 41
          },
          "marti" : {
+            "agents" : {
+               "Viper" : 1,
+               "Yoru" : 1
+            },
             "assists" : 20,
             "hs" : 17,
             "kills" : 38
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 1
+            },
             "assists" : 25,
             "hs" : 31,
             "kills" : 46
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Killjoy" : 1
+            },
             "assists" : 7,
             "hs" : 44,
             "kills" : 46
@@ -186,6 +287,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607673" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-02-09",
       "equipe" : {
@@ -194,21 +296,37 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Yoru" : 1
+            },
             "assists" : 6,
             "hs" : 35,
             "kills" : 37
          },
          "marti" : {
+            "agents" : {
+               "Viper" : 1,
+               "Yoru" : 1
+            },
             "assists" : 13,
             "hs" : 28,
             "kills" : 32
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 1
+            },
             "assists" : 20,
             "hs" : 32,
             "kills" : 34
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Killjoy" : 1
+            },
             "assists" : 10,
             "hs" : 32,
             "kills" : 25
@@ -217,6 +335,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607677" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-02-10",
       "equipe" : {
@@ -225,21 +344,39 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Raze" : 1,
+               "Yoru" : 1
+            },
             "assists" : 15,
             "hs" : 27,
             "kills" : 54
          },
          "marti" : {
+            "agents" : {
+               "Viper" : 1,
+               "Yoru" : 2
+            },
             "assists" : 19,
             "hs" : 21,
             "kills" : 40
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 2
+            },
             "assists" : 25,
             "hs" : 34,
             "kills" : 30
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Killjoy" : 1,
+               "Viper" : 1
+            },
             "assists" : 12,
             "hs" : 32,
             "kills" : 41
@@ -248,6 +385,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "607686" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-02-12",
       "equipe" : {
@@ -256,21 +394,37 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Raze" : 1,
+               "Yoru" : 2
+            },
             "assists" : 7,
             "hs" : 39,
             "kills" : 50
          },
          "marti" : {
+            "agents" : {
+               "Tejo" : 1,
+               "Viper" : 1,
+               "Yoru" : 1
+            },
             "assists" : 12,
             "hs" : 23,
             "kills" : 44
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 3
+            },
             "assists" : 19,
             "hs" : 35,
             "kills" : 56
          },
          "wens" : {
+            "agents" : {
+               "Killjoy" : 1,
+               "Viper" : 2
+            },
             "assists" : 13,
             "hs" : 32,
             "kills" : 36
@@ -279,6 +433,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "625800" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-02-19",
       "equipe" : {
@@ -287,21 +442,34 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2
+            },
             "assists" : 5,
             "hs" : 32,
             "kills" : 39
          },
          "marti" : {
+            "agents" : {
+               "Yoru" : 2
+            },
             "assists" : 10,
             "hs" : 31,
             "kills" : 27
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 2
+            },
             "assists" : 10,
             "hs" : 35,
             "kills" : 28
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Viper" : 1
+            },
             "assists" : 8,
             "hs" : 50,
             "kills" : 22
@@ -310,6 +478,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "625801" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-02-20",
       "equipe" : {
@@ -318,21 +487,36 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2,
+               "Raze" : 1
+            },
             "assists" : 9,
             "hs" : 29,
             "kills" : 59
          },
          "marti" : {
+            "agents" : {
+               "Yoru" : 3
+            },
             "assists" : 10,
             "hs" : 29,
             "kills" : 59
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 2
+            },
             "assists" : 26,
             "hs" : 48,
             "kills" : 45
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Viper" : 2
+            },
             "assists" : 10,
             "hs" : 40,
             "kills" : 39
@@ -341,6 +525,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "625802" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-02-22",
       "equipe" : {
@@ -349,21 +534,36 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2,
+               "Raze" : 1
+            },
             "assists" : 16,
             "hs" : 32,
             "kills" : 60
          },
          "marti" : {
+            "agents" : {
+               "Yoru" : 3
+            },
             "assists" : 18,
             "hs" : 23,
             "kills" : 52
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 2
+            },
             "assists" : 21,
             "hs" : 37,
             "kills" : 51
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2,
+               "Viper" : 1
+            },
             "assists" : 13,
             "hs" : 36,
             "kills" : 48
@@ -372,6 +572,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 1"
    },
    "664308" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-04-27",
       "equipe" : {
@@ -380,21 +581,34 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2
+            },
             "assists" : 7,
             "hs" : 25,
             "kills" : 33
          },
          "marti" : {
+            "agents" : {
+               "Phoenix" : 2
+            },
             "assists" : 23,
             "hs" : 26,
             "kills" : 29
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 1
+            },
             "assists" : 12,
             "hs" : 37,
             "kills" : 29
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2
+            },
             "assists" : 9,
             "hs" : 44,
             "kills" : 28
@@ -403,6 +617,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "664314" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-04-29",
       "equipe" : {
@@ -411,21 +626,36 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2
+            },
             "assists" : 11,
             "hs" : 28,
             "kills" : 25
          },
          "marti" : {
+            "agents" : {
+               "Phoenix" : 1,
+               "Raze" : 1
+            },
             "assists" : 10,
             "hs" : 32,
             "kills" : 35
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 1
+            },
             "assists" : 17,
             "hs" : 30,
             "kills" : 36
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Vyse" : 1
+            },
             "assists" : 9,
             "hs" : 32,
             "kills" : 32
@@ -434,6 +664,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "664318" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-04-30",
       "equipe" : {
@@ -442,21 +673,37 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2,
+               "Raze" : 1
+            },
             "assists" : 8,
             "hs" : 32,
             "kills" : 44
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 2,
+               "Raze" : 1
+            },
             "assists" : 22,
             "hs" : 27,
             "kills" : 45
          },
          "nami" : {
+            "agents" : {
+               "Brimstone" : 1,
+               "Omen" : 2
+            },
             "assists" : 25,
             "hs" : 35,
             "kills" : 52
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2,
+               "Vyse" : 1
+            },
             "assists" : 16,
             "hs" : 31,
             "kills" : 50
@@ -465,6 +712,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "666215" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-05-04",
       "equipe" : {
@@ -473,21 +721,37 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 3
+            },
             "assists" : 9,
             "hs" : 31,
             "kills" : 41
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1,
+               "Raze" : 1
+            },
             "assists" : 24,
             "hs" : 28,
             "kills" : 41
          },
          "nami" : {
+            "agents" : {
+               "Brimstone" : 1,
+               "Omen" : 2
+            },
             "assists" : 22,
             "hs" : 30,
             "kills" : 46
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2,
+               "Vyse" : 1
+            },
             "assists" : 10,
             "hs" : 30,
             "kills" : 35
@@ -496,6 +760,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "666224" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-05-06",
       "equipe" : {
@@ -504,21 +769,36 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Raze" : 1
+            },
             "assists" : 9,
             "hs" : 15,
             "kills" : 34
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Raze" : 1
+            },
             "assists" : 17,
             "hs" : 26,
             "kills" : 26
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 2
+            },
             "assists" : 12,
             "hs" : 25,
             "kills" : 24
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Vyse" : 1
+            },
             "assists" : 5,
             "hs" : 43,
             "kills" : 33
@@ -527,6 +807,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "666227" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-05-07",
       "equipe" : {
@@ -535,21 +816,38 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Jett" : 3
+            },
             "assists" : 9,
             "hs" : 32,
             "kills" : 50
          },
          "marti" : {
+            "agents" : {
+               "Kayo" : 1,
+               "Phoenix" : 1,
+               "Raze" : 1
+            },
             "assists" : 29,
             "hs" : 28,
             "kills" : 52
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 2
+            },
             "assists" : 19,
             "hs" : 33,
             "kills" : 48
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Viper" : 1,
+               "Vyse" : 1
+            },
             "assists" : 12,
             "hs" : 30,
             "kills" : 49
@@ -558,6 +856,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "671702" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-05-11",
       "equipe" : {
@@ -566,21 +865,38 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 3
+            },
             "assists" : 15,
             "hs" : 30,
             "kills" : 68
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1,
+               "Raze" : 1
+            },
             "assists" : 38,
             "hs" : 23,
             "kills" : 50
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Brimstone" : 1,
+               "Omen" : 1
+            },
             "assists" : 16,
             "hs" : 28,
             "kills" : 56
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2,
+               "Vyse" : 1
+            },
             "assists" : 16,
             "hs" : 29,
             "kills" : 39
@@ -589,6 +905,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "671708" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-05-13",
       "equipe" : {
@@ -597,21 +914,38 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 3
+            },
             "assists" : 10,
             "hs" : 35,
             "kills" : 37
          },
          "marti" : {
+            "agents" : {
+               "Kayo" : 1,
+               "Phoenix" : 1,
+               "Raze" : 1
+            },
             "assists" : 17,
             "hs" : 30,
             "kills" : 43
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 2
+            },
             "assists" : 18,
             "hs" : 31,
             "kills" : 39
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Viper" : 1,
+               "Vyse" : 1
+            },
             "assists" : 9,
             "hs" : 24,
             "kills" : 36
@@ -620,6 +954,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "671714" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-05-14",
       "equipe" : {
@@ -628,21 +963,38 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2,
+               "Raze" : 1
+            },
             "assists" : 12,
             "hs" : 27,
             "kills" : 58
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Kayo" : 1,
+               "Phoenix" : 1
+            },
             "assists" : 39,
             "hs" : 33,
             "kills" : 61
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Omen" : 2
+            },
             "assists" : 24,
             "hs" : 32,
             "kills" : 45
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2,
+               "Viper" : 1
+            },
             "assists" : 17,
             "hs" : 31,
             "kills" : 55
@@ -651,6 +1003,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "680955" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-05-21",
       "equipe" : {
@@ -659,21 +1012,36 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Jett" : 1,
+               "Neon" : 1,
+               "Raze" : 1
+            },
             "assists" : 13,
             "hs" : 30,
             "kills" : 42
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 2
+            },
             "assists" : 18,
             "hs" : 34,
             "kills" : 56
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 3
+            },
             "assists" : 21,
             "hs" : 28,
             "kills" : 32
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 3
+            },
             "assists" : 8,
             "hs" : 42,
             "kills" : 46
@@ -682,6 +1050,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "680957" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-05-22",
       "equipe" : {
@@ -690,21 +1059,36 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2
+            },
             "assists" : 5,
             "hs" : 25,
             "kills" : 34
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Kayo" : 1
+            },
             "assists" : 23,
             "hs" : 29,
             "kills" : 27
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Brimstone" : 1
+            },
             "assists" : 20,
             "hs" : 42,
             "kills" : 36
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Viper" : 1
+            },
             "assists" : 8,
             "hs" : 36,
             "kills" : 29
@@ -713,6 +1097,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "680958" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-05-24",
       "equipe" : {
@@ -721,21 +1106,37 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 3
+            },
             "assists" : 9,
             "hs" : 27,
             "kills" : 52
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1,
+               "Raze" : 1
+            },
             "assists" : 26,
             "hs" : 22,
             "kills" : 39
          },
          "nami" : {
+            "agents" : {
+               "Astra" : 1,
+               "Brimstone" : 1,
+               "Omen" : 1
+            },
             "assists" : 20,
             "hs" : 30,
             "kills" : 46
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 3
+            },
             "assists" : 13,
             "hs" : 27,
             "kills" : 40
@@ -744,6 +1145,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 2"
    },
    "715874" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-07-20",
       "equipe" : {
@@ -752,21 +1154,35 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2
+            },
             "assists" : 8,
             "hs" : 35,
             "kills" : 38
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1
+            },
             "assists" : 20,
             "hs" : 37,
             "kills" : 43
          },
          "nami" : {
+            "agents" : {
+               "Harbor" : 1,
+               "Omen" : 1
+            },
             "assists" : 11,
             "hs" : 33,
             "kills" : 33
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2
+            },
             "assists" : 10,
             "hs" : 32,
             "kills" : 35
@@ -775,6 +1191,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "715880" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-07-21",
       "equipe" : {
@@ -783,21 +1200,34 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2
+            },
             "assists" : 9,
             "hs" : 33,
             "kills" : 25
          },
          "marti" : {
+            "agents" : {
+               "Phoenix" : 2
+            },
             "assists" : 12,
             "hs" : 35,
             "kills" : 36
          },
          "nami" : {
+            "agents" : {
+               "Harbor" : 1,
+               "Omen" : 1
+            },
             "assists" : 24,
             "hs" : 36,
             "kills" : 34
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2
+            },
             "assists" : 13,
             "hs" : 33,
             "kills" : 29
@@ -806,6 +1236,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "715885" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-07-23",
       "equipe" : {
@@ -814,21 +1245,34 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Raze" : 1
+            },
             "assists" : 9,
             "hs" : 48,
             "kills" : 38
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 2
+            },
             "assists" : 21,
             "hs" : 37,
             "kills" : 39
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 2
+            },
             "assists" : 15,
             "hs" : 31,
             "kills" : 37
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2
+            },
             "assists" : 10,
             "hs" : 28,
             "kills" : 22
@@ -837,6 +1281,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716578" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-07-27",
       "equipe" : {
@@ -845,21 +1290,34 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Raze" : 2
+            },
             "assists" : 3,
             "hs" : 34,
             "kills" : 39
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1
+            },
             "assists" : 13,
             "hs" : 24,
             "kills" : 31
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 2
+            },
             "assists" : 14,
             "hs" : 52,
             "kills" : 24
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2
+            },
             "assists" : 10,
             "hs" : 23,
             "kills" : 26
@@ -868,6 +1326,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716586" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-07-29",
       "equipe" : {
@@ -876,21 +1335,36 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Phoenix" : 1,
+               "Raze" : 2
+            },
             "assists" : 6,
             "hs" : 38,
             "kills" : 36
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1,
+               "Yoru" : 1
+            },
             "assists" : 16,
             "hs" : 20,
             "kills" : 29
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 3
+            },
             "assists" : 17,
             "hs" : 40,
             "kills" : 27
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 3
+            },
             "assists" : 7,
             "hs" : 33,
             "kills" : 37
@@ -899,6 +1373,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716590" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-07-30",
       "equipe" : {
@@ -907,21 +1382,34 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Raze" : 2
+            },
             "assists" : 6,
             "hs" : 28,
             "kills" : 47
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1
+            },
             "assists" : 18,
             "hs" : 33,
             "kills" : 42
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 2
+            },
             "assists" : 18,
             "hs" : 31,
             "kills" : 34
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2
+            },
             "assists" : 10,
             "hs" : 28,
             "kills" : 29
@@ -930,6 +1418,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716623" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-08-03",
       "equipe" : {
@@ -938,21 +1427,37 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Phoenix" : 1,
+               "Raze" : 1
+            },
             "assists" : 10,
             "hs" : 39,
             "kills" : 55
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1,
+               "Yoru" : 1
+            },
             "assists" : 20,
             "hs" : 29,
             "kills" : 48
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 3
+            },
             "assists" : 19,
             "hs" : 35,
             "kills" : 47
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 3
+            },
             "assists" : 15,
             "hs" : 34,
             "kills" : 53
@@ -961,6 +1466,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716632" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-08-05",
       "equipe" : {
@@ -969,21 +1475,36 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Phoenix" : 1
+            },
             "assists" : 8,
             "hs" : 37,
             "kills" : 40
          },
          "marti" : {
+            "agents" : {
+               "Phoenix" : 1,
+               "Yoru" : 1
+            },
             "assists" : 8,
             "hs" : 25,
             "kills" : 21
          },
          "nami" : {
+            "agents" : {
+               "Harbor" : 1,
+               "Omen" : 1
+            },
             "assists" : 23,
             "hs" : 20,
             "kills" : 18
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2
+            },
             "assists" : 8,
             "hs" : 36,
             "kills" : 21
@@ -992,6 +1513,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "716636" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-08-06",
       "equipe" : {
@@ -1000,16 +1522,27 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 1,
+               "Phoenix" : 1
+            },
             "assists" : 11,
             "hs" : 42,
             "kills" : 28
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Yoru" : 1
+            },
             "assists" : 11,
             "hs" : 27,
             "kills" : 25
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2
+            },
             "assists" : 7,
             "hs" : 35,
             "kills" : 33
@@ -1018,6 +1551,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "732787" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-08-13",
       "equipe" : {
@@ -1026,21 +1560,36 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Jett" : 1,
+               "Phoenix" : 1,
+               "Raze" : 1
+            },
             "assists" : 13,
             "hs" : 39,
             "kills" : 71
          },
          "marti" : {
+            "agents" : {
+               "Phoenix" : 2,
+               "Yoru" : 1
+            },
             "assists" : 18,
             "hs" : 31,
             "kills" : 48
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 3
+            },
             "assists" : 22,
             "hs" : 31,
             "kills" : 43
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 3
+            },
             "assists" : 9,
             "hs" : 21,
             "kills" : 31
@@ -1049,6 +1598,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "732790" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-08-16",
       "equipe" : {
@@ -1057,21 +1607,37 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Jett" : 1,
+               "Neon" : 1,
+               "Phoenix" : 1
+            },
             "assists" : 16,
             "hs" : 35,
             "kills" : 60
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1,
+               "Yoru" : 1
+            },
             "assists" : 15,
             "hs" : 26,
             "kills" : 39
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 3
+            },
             "assists" : 19,
             "hs" : 30,
             "kills" : 43
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 3
+            },
             "assists" : 7,
             "hs" : 27,
             "kills" : 52
@@ -1080,6 +1646,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "732792" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-08-18",
       "equipe" : {
@@ -1088,21 +1655,35 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 3
+            },
             "assists" : 9,
             "hs" : 33,
             "kills" : 53
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 2
+            },
             "assists" : 27,
             "hs" : 23,
             "kills" : 42
          },
          "nami" : {
+            "agents" : {
+               "Harbor" : 2,
+               "Omen" : 1
+            },
             "assists" : 19,
             "hs" : 40,
             "kills" : 50
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 3
+            },
             "assists" : 11,
             "hs" : 35,
             "kills" : 43
@@ -1111,6 +1692,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "732793" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-08-30",
       "equipe" : {
@@ -1119,21 +1701,40 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Jett" : 1,
+               "Neon" : 2,
+               "Phoenix" : 1,
+               "Raze" : 1
+            },
             "assists" : 21,
             "hs" : 39,
             "kills" : 71
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 2,
+               "Yoru" : 2
+            },
             "assists" : 18,
             "hs" : 32,
             "kills" : 88
          },
          "nami" : {
+            "agents" : {
+               "Harbor" : 1,
+               "Omen" : 4
+            },
             "assists" : 34,
             "hs" : 36,
             "kills" : 75
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 4,
+               "Vyse" : 1
+            },
             "assists" : 22,
             "hs" : 28,
             "kills" : 53
@@ -1142,6 +1743,7 @@
       "tournoi" : "Game Changers 2026: EMEA Stage 3"
    },
    "773430" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-10-23",
       "equipe" : {
@@ -1150,26 +1752,44 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2
+            },
             "assists" : 10,
             "hs" : 28,
             "kills" : 26
          },
          "marti" : {
+            "agents" : {
+               "Phoenix" : 1,
+               "Yoru" : 1
+            },
             "assists" : 8,
             "hs" : 20,
             "kills" : 34
          },
          "nami" : {
+            "agents" : {
+               "Harbor" : 1,
+               "Omen" : 1
+            },
             "assists" : 13,
             "hs" : 35,
             "kills" : 21
          },
          "safiaa" : {
+            "agents" : {
+               "Fade" : 2
+            },
             "assists" : 9,
             "hs" : 38,
             "kills" : 25
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 1,
+               "Viper" : 1
+            },
             "assists" : 12,
             "hs" : 32,
             "kills" : 57
@@ -1178,6 +1798,7 @@
       "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
    },
    "773433" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-10-27",
       "equipe" : {
@@ -1186,26 +1807,41 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 2
+            },
             "assists" : 12,
             "hs" : 31,
             "kills" : 28
          },
          "marti" : {
+            "agents" : {
+               "Phoenix" : 2
+            },
             "assists" : 24,
             "hs" : 26,
             "kills" : 43
          },
          "nami" : {
+            "agents" : {
+               "Omen" : 2
+            },
             "assists" : 27,
             "hs" : 28,
             "kills" : 34
          },
          "safiaa" : {
+            "agents" : {
+               "Sova" : 2
+            },
             "assists" : 14,
             "hs" : 40,
             "kills" : 37
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2
+            },
             "assists" : 7,
             "hs" : 40,
             "kills" : 23
@@ -1214,6 +1850,7 @@
       "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
    },
    "773435" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-10-30",
       "equipe" : {
@@ -1222,26 +1859,45 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Neon" : 3
+            },
             "assists" : 10,
             "hs" : 35,
             "kills" : 53
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 1,
+               "Yoru" : 1
+            },
             "assists" : 18,
             "hs" : 36,
             "kills" : 58
          },
          "nami" : {
+            "agents" : {
+               "Harbor" : 1,
+               "Omen" : 2
+            },
             "assists" : 21,
             "hs" : 34,
             "kills" : 56
          },
          "safiaa" : {
+            "agents" : {
+               "Fade" : 3
+            },
             "assists" : 23,
             "hs" : 28,
             "kills" : 38
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 2,
+               "Viper" : 1
+            },
             "assists" : 17,
             "hs" : 28,
             "kills" : 34
@@ -1250,6 +1906,7 @@
       "tournoi" : "Game Changers 2026: Championship SÃ£o Paulo"
    },
    "773436" : {
+      "agents_lus" : true,
       "compte" : true,
       "date" : "2026-11-01",
       "equipe" : {
@@ -1258,26 +1915,47 @@
       },
       "joueuses" : {
          "berryx" : {
+            "agents" : {
+               "Jett" : 1,
+               "Neon" : 4
+            },
             "assists" : 17,
             "hs" : 36,
             "kills" : 76
          },
          "marti" : {
+            "agents" : {
+               "Breach" : 1,
+               "Phoenix" : 3,
+               "Yoru" : 1
+            },
             "assists" : 40,
             "hs" : 27,
             "kills" : 72
          },
          "nami" : {
+            "agents" : {
+               "Harbor" : 1,
+               "Omen" : 4
+            },
             "assists" : 36,
             "hs" : 32,
             "kills" : 65
          },
          "safiaa" : {
+            "agents" : {
+               "Fade" : 2,
+               "Sova" : 3
+            },
             "assists" : 28,
             "hs" : 36,
             "kills" : 76
          },
          "wens" : {
+            "agents" : {
+               "Cypher" : 4,
+               "Viper" : 1
+            },
             "assists" : 15,
             "hs" : 34,
             "kills" : 81

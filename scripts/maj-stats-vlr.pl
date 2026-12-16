@@ -71,6 +71,17 @@ sub lire_match {
       $stats{$id} = { kills => $k + 0, assists => ($a // 0) + 0, hs => $hs };
     }
   }
+  # Agents joués : un agent par joueuse sur chaque map de la série
+  while ($html =~ /class="vm-stats-game[^"]*" data-game-id="\d+">(.*?)(?=class="vm-stats-game[^"]*" data-game-id=|\z)/gs) {
+    my $map = $1;
+    for my $ligne (split /<div class="ovw-row">/, $map) {
+      my ($id) = $ligne =~ /href="\/player\/(\d+)\// or next;
+      next unless $ligne =~ /ovw-player-tag[^>]*>\s*\Q$TAG\E\s*</;
+      my ($agent) = $ligne =~ /mod-agent[^>]*><img[^>]*title="([^"]+)"/ or next;
+      $stats{$id}{agents}{$agent}++ if $stats{$id};
+    }
+  }
+
   # Totaux de toute l'équipe sur la série (toutes les joueuses de Gentle Mates GC, remplaçantes comprises)
   my %equipe = (kills => 0, assists => 0);
   for my $s (values %stats) {
@@ -97,8 +108,8 @@ die "Aucun match trouvé sur la page de l'équipe : VLR.gg a peut-être changé 
 
 # ---------- Lecture des nouveaux matchs ----------
 for my $id (sort { $a <=> $b } keys %trouves) {
-  # déjà connu (les anciens matchs sans totaux d'équipe sont relus une fois)
-  next if $cache->{$id} && (!$cache->{$id}{compte} || $cache->{$id}{equipe});
+  # déjà connu (les anciens matchs sans agents sont relus une fois)
+  next if $cache->{$id} && (!$cache->{$id}{compte} || $cache->{$id}{agents_lus});
   my $match = lire_match(telecharger($trouves{$id}));
   unless ($match) {
     warn "Match $id : page illisible, ignoré pour aujourd'hui\n";
@@ -123,11 +134,13 @@ for my $id (sort { $a <=> $b } keys %trouves) {
     compte  => JSON::PP::true,
     joueuses => \%nos_stats,
     equipe  => $match->{equipe},
+    agents_lus => JSON::PP::true,
   };
   print "  compté : $match->{date} $match->{tournoi} ($id)\n";
 }
 
 # ---------- Totaux ----------
+# Agents : nombre de maps jouées avec chaque agent.
 # Taux de headshots : moyenne simple des taux donnés par VLR.gg pour chaque match.
 # Part de l'équipe : kills (ou assists) de la joueuse / kills (ou assists) de toute l'équipe,
 # sur les seuls matchs qu'elle a joués. Une joueuse arrivée plus tard n'est donc pas pénalisée.
@@ -144,6 +157,7 @@ for my $match (values %$cache) {
     $totaux{$j}{assists} += $s->{assists};
     $totaux{$j}{kills_equipe}   += $match->{equipe}{kills};
     $totaux{$j}{assists_equipe} += $match->{equipe}{assists};
+    $totaux{$j}{agents}{$_} += $s->{agents}{$_} for keys %{ $s->{agents} || {} };
     if (defined $s->{hs}) {
       $totaux{$j}{hs_somme}  += $s->{hs};
       $totaux{$j}{hs_matchs}++;
@@ -162,7 +176,22 @@ for my $j (keys %totaux) {
     hs      => $t->{hs_matchs} ? 0 + sprintf('%.1f', $t->{hs_somme} / $t->{hs_matchs}) : 0,
     part_kills   => $t->{kills_equipe}   ? 0 + sprintf('%.1f', 100 * $t->{kills}   / $t->{kills_equipe})   : 0,
     part_assists => $t->{assists_equipe} ? 0 + sprintf('%.1f', 100 * $t->{assists} / $t->{assists_equipe}) : 0,
+    agents       => $t->{agents} || {},
   };
+}
+
+# ---------- Images des agents ----------
+# Une image par agent dans img/agents/<nom>.png ; celle d'un nouvel agent est copiée depuis VLR.gg.
+mkdir 'img/agents' unless -d 'img/agents';
+my %agents = map { %{ $_->{agents} } } values %stats;
+for my $agent (sort keys %agents) {
+  my $fichier = 'img/agents/' . (lc($agent) =~ s/[^a-z0-9]//gr) . '.png';
+  next if -e $fichier;
+  my $url = 'https://www.vlr.gg/img/vlr/game/agents/' . (lc($agent) =~ s/[^a-z0-9]//gr) . '.png';
+  sleep 2;
+  system('curl', '-sSfL', '-A', $UA, '-o', $fichier, $url) == 0
+    ? print "  image ajoutée : $fichier\n"
+    : do { unlink $fichier; warn "Image introuvable pour l'agent $agent ($url)\n" };
 }
 
 # ---------- Écriture des fichiers ----------

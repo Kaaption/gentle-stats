@@ -16,6 +16,26 @@ const pourcent = (n) => n.toLocaleString("fr-FR", { maximumFractionDigits: 1 }) 
 bloc.querySelector('[data-part="kills"]').textContent = pourcent(joueuse.part_kills) + " de l’équipe";
 bloc.querySelector('[data-part="assists"]').textContent = pourcent(joueuse.part_assists) + " de l’équipe";
 
+// Agents joués : du plus joué au moins joué (seuls ceux joués au moins une fois)
+const NOMS_AGENTS = { Kayo: "KAY/O" };
+const listeAgents = document.querySelector(".agents");
+Object.entries(joueuse.agents)
+  .sort((a, b) => b[1] - a[1])
+  .forEach(([agent, maps]) => {
+    const li = document.createElement("li");
+    const nom = NOMS_AGENTS[agent] || agent;
+    const img = document.createElement("img");
+    img.className = "agent-img";
+    img.src = `../img/agents/${agent.toLowerCase().replace(/[^a-z0-9]/g, "")}.png`;
+    img.alt = nom;
+    img.title = nom;
+    const nb = document.createElement("span");
+    nb.className = "agent-nb";
+    nb.textContent = maps > 1 ? `${maps} maps` : `${maps} map`;
+    li.append(img, nb);
+    listeAgents.appendChild(li);
+  });
+
 bloc.querySelector(".source").innerHTML =
   `${joueuse.matchs} BO joués en VCT Game Changers avec Gentle Mates GC. ` +
   `Source : <a href="https://www.vlr.gg/team/21093/gentle-mates-gc">VLR.gg</a>, mis à jour chaque jour. ` +
