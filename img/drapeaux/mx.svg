@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="30" height="20" preserveAspectRatio="none">
+  <rect width="100" height="200" fill="#006847"/>
+  <rect x="100" width="100" height="200" fill="#FFFFFF"/>
+  <rect x="200" width="100" height="200" fill="#CE1126"/>
+  <!-- écusson simplifié : aigle brun sur un cactus vert -->
+  <ellipse cx="150" cy="100" rx="26" ry="30" fill="#8C5A2B"/>
+  <path d="M128 122 Q150 140 172 122" fill="none" stroke="#006847" stroke-width="6"/>
+</svg>

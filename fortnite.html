@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fortnite – Gentle Stats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gentle Stats</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+
+        <div class="has-dropdown">
+          <a href="#" class="active" aria-haspopup="true">Jeux</a>
+          <ul class="dropdown">
+            <li><a href="call-of-duty.html">Call of Duty</a></li>
+            <li><a href="fortnite.html">Fortnite</a></li>
+            <li><a href="rocket-league.html">Rocket League</a></li>
+            <li><a href="valorant.html">Valorant</a></li>
+            <li><a href="valorant-gc.html">Valorant GC</a></li>
+          </ul>
+        </div>
+
+        <a href="#">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>Fortnite</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container roster">
+
+        <div class="roster-block">
+          <h2>Joueurs</h2>
+          <div class="cards">
+          <a class="card-link" href="joueurs/sky.html">
+            <figure class="card">
+              <img src="img/fortnite/sky.jpg" alt="Sky" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Sky</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/scroll.html">
+            <figure class="card">
+              <img src="img/fortnite/scroll.jpg" alt="Scroll" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Scroll</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/pollo.html">
+            <figure class="card">
+              <img src="img/fortnite/pollo.jpg" alt="Pollo" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Pollo</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/rax.html">
+            <figure class="card">
+              <img src="img/fortnite/rax.jpg" alt="Rax" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Rax</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/vanyak.html">
+            <figure class="card">
+              <img src="img/fortnite/vanyak.jpg" alt="Vanyak" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Vanyak</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/akiira.html">
+            <figure class="card">
+              <img src="img/fortnite/akiira.jpg" alt="Akiira" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Akiira</figcaption>
+            </figure>
+          </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Palmarès</h2>
+
+        <h3 id="titre-saison">Saison 2026/2027</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Joueurs</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-saison"></tbody>
+          </table>
+        </div>
+
+        <h3>Saisons précédentes</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Joueurs</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-precedents"></tbody>
+          </table>
+        </div>
+
+        <p class="source">Source : <a href="https://liquipedia.net/fortnite/Gentle_Mates/Player_Results">Liquipedia</a> (CC-BY-SA 3.0), mis à jour chaque jour.<br>
+          Majors FNCS (Grand Finals, Europe et Amérique du Nord), FNCS Global Championship et Esports World Cup.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/palmares-fortnite.js"></script>
+  <script src="js/palmares.js"></script>
+
+</body>
+</html>

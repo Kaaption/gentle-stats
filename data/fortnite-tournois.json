@@ -1,0 +1,194 @@
+{
+   "Fortnite_Champion_Series/2025/Major_1/Europe|Akiira/PodaSai/xsweeze" : {
+      "date" : "2025-02-16",
+      "equipe" : [
+         "Akiira",
+         "PodaSai",
+         "xsweeze"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 31,
+      "page" : "Fortnite_Champion_Series/2025/Major_1/Europe",
+      "tournoi" : "FNCS 2025 - Major 1: Europe - Grand Finals",
+      "victoires" : 0
+   },
+   "Fortnite_Champion_Series/2025/Major_1/Europe|MariusCOW/Pixie/Vanyak3kk" : {
+      "date" : "2025-02-16",
+      "equipe" : [
+         "Vanyak3kk",
+         "Pixie",
+         "MariusCOW"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 58,
+      "page" : "Fortnite_Champion_Series/2025/Major_1/Europe",
+      "tournoi" : "FNCS 2025 - Major 1: Europe - Grand Finals",
+      "victoires" : 0
+   },
+   "Fortnite_Champion_Series/2025/Major_2/Europe|Akiira/Kurama/Werex" : {
+      "date" : "2025-04-27",
+      "equipe" : [
+         "Akiira",
+         "Kurama",
+         "Werex"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 43,
+      "page" : "Fortnite_Champion_Series/2025/Major_2/Europe",
+      "tournoi" : "FNCS 2025 - Major 2: Europe - Grand Finals",
+      "victoires" : 0
+   },
+   "Fortnite_Champion_Series/2025/Major_2/Europe|MariusCOW/Pixie/Vanyak3kk" : {
+      "date" : "2025-04-27",
+      "equipe" : [
+         "Vanyak3kk",
+         "Pixie",
+         "MariusCOW"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 69,
+      "page" : "Fortnite_Champion_Series/2025/Major_2/Europe",
+      "tournoi" : "FNCS 2025 - Major 2: Europe - Grand Finals",
+      "victoires" : 4
+   },
+   "Fortnite_Champion_Series/2025/Major_2/North_America_Central|Acorn/Ajerss/Pollo" : {
+      "date" : "2025-04-27",
+      "equipe" : [
+         "Ajerss",
+         "Acorn",
+         "Pollo"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 63,
+      "page" : "Fortnite_Champion_Series/2025/Major_2/North_America_Central",
+      "tournoi" : "FNCS 2025 - Major 2: NA Central - Grand Finals",
+      "victoires" : 1
+   },
+   "Fortnite_Champion_Series/2025/Major_3/Europe|Akiira/Kurama/Werex" : {
+      "date" : "2025-08-03",
+      "equipe" : [
+         "Akiira",
+         "Kurama",
+         "Werex"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 36,
+      "page" : "Fortnite_Champion_Series/2025/Major_3/Europe",
+      "tournoi" : "FNCS 2025 - Major 3: Europe - Grand Finals",
+      "victoires" : 0
+   },
+   "Fortnite_Champion_Series/2025/Major_3/Europe|MariusCOW/Pixie/Vanyak3kk" : {
+      "date" : "2025-08-03",
+      "equipe" : [
+         "Vanyak3kk",
+         "Pixie",
+         "MariusCOW"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 52,
+      "page" : "Fortnite_Champion_Series/2025/Major_3/Europe",
+      "tournoi" : "FNCS 2025 - Major 3: Europe - Grand Finals",
+      "victoires" : 1
+   },
+   "Fortnite_Champion_Series/2025/Major_3/North_America_Central|Acorn/Ajerss/Pollo" : {
+      "date" : "2025-08-03",
+      "equipe" : [
+         "Ajerss",
+         "Acorn",
+         "Pollo"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 78,
+      "page" : "Fortnite_Champion_Series/2025/Major_3/North_America_Central",
+      "tournoi" : "FNCS 2025 - Major 3: NA Central - Grand Finals",
+      "victoires" : 4
+   },
+   "Fortnite_Champion_Series/2025|Acorn/Ajerss/Pollo" : {
+      "date" : "2025-09-07",
+      "equipe" : [
+         "Ajerss",
+         "Acorn",
+         "Pollo"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 45,
+      "page" : "Fortnite_Champion_Series/2025",
+      "tournoi" : "FNCS 2025 Global Championship",
+      "victoires" : 0
+   },
+   "Fortnite_Champion_Series/2025|MariusCOW/Pixie/Vanyak3kk" : {
+      "date" : "2025-09-07",
+      "equipe" : [
+         "Vanyak3kk",
+         "Pixie",
+         "MariusCOW"
+      ],
+      "format" : "trio",
+      "games" : 12,
+      "kills" : 45,
+      "page" : "Fortnite_Champion_Series/2025",
+      "tournoi" : "FNCS 2025 Global Championship",
+      "victoires" : 0
+   },
+   "Fortnite_Champion_Series/2026/Major_1/Europe|Akiira/Kurama" : {
+      "date" : "2026-04-26",
+      "equipe" : [
+         "Akiira",
+         "Kurama"
+      ],
+      "format" : "duo",
+      "games" : 12,
+      "kills" : 17,
+      "page" : "Fortnite_Champion_Series/2026/Major_1/Europe",
+      "tournoi" : "FNCS 2026 - Major 1: Europe - Grand Finals",
+      "victoires" : 0
+   },
+   "Fortnite_Champion_Series/2026|JannisZ/Rax" : {
+      "date" : "2026-09-27",
+      "equipe" : [
+         "Rax",
+         "JannisZ"
+      ],
+      "format" : "duo",
+      "games" : 12,
+      "kills" : 32,
+      "page" : "Fortnite_Champion_Series/2026",
+      "tournoi" : "FNCS 2026 Global Championship",
+      "victoires" : 0
+   },
+   "Reload_Elite_Series/2026/Qualifier_2/Europe|Akiira/Kurama" : {
+      "date" : "2026-03-01",
+      "equipe" : [
+         "Akiira",
+         "Kurama"
+      ],
+      "format" : "reload",
+      "games" : 8,
+      "kills" : 21,
+      "page" : "Reload_Elite_Series/2026/Qualifier_2/Europe",
+      "tournoi" : "Reload Elite Series 2026 - Qualifier 2: Europe",
+      "victoires" : 0
+   },
+   "Reload_Elite_Series/2026/Qualifier_3/Europe|Akiira/Kurama" : {
+      "date" : "2026-05-17",
+      "equipe" : [
+         "Akiira",
+         "Kurama"
+      ],
+      "format" : "reload",
+      "games" : 8,
+      "kills" : 24,
+      "page" : "Reload_Elite_Series/2026/Qualifier_3/Europe",
+      "tournoi" : "Reload Elite Series 2026 - Qualifier 3: Europe",
+      "victoires" : 0
+   }
+}

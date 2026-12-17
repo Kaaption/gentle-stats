@@ -10,10 +10,13 @@ document.getElementById("titre-saison").textContent = `Saison ${annee}/${annee +
 
 function remplir(idTableau, resultats) {
   const tbody = document.getElementById(idTableau);
+  const avecJoueurs = [...tbody.closest("table").querySelectorAll("th")].some((th) => th.textContent === "Joueurs");
   tbody.innerHTML = "";
   for (const r of resultats) {
     const tr = document.createElement("tr");
-    for (const valeur of [r.place, r.tournoi, r.date]) {
+    // Colonne "Joueurs" seulement si la page en a une (Fortnite)
+    const colonnes = avecJoueurs ? [r.place, r.tournoi, (r.joueurs || []).join(", "), r.date] : [r.place, r.tournoi, r.date];
+    for (const valeur of colonnes) {
       const td = document.createElement("td");
       td.textContent = valeur;
       tr.appendChild(td);

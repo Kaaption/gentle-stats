@@ -31,6 +31,7 @@ jobs:
       stats: ${{ steps.stats.outcome }}
       stats_vlr: ${{ steps.stats_vlr.outcome }}
       stats_cod: ${{ steps.stats_cod.outcome }}
+      stats_fn: ${{ steps.stats_fn.outcome }}
     steps:
       - uses: actions/checkout@v7
 
@@ -41,12 +42,13 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: |
-          # une ligne par jeu : wiki Liquipedia, page de l'équipe, fichier du site,
+          # une ligne par jeu : wiki Liquipedia, page des résultats, fichier du site,
           # puis (facultatif) le filtre des tournois gardés
           equipes="
-          rocketleague Gentle_Mates       js/palmares-rocket-league.js
-          valorant     Gentle_Mates_GC    js/palmares-valorant-gc.js
-          callofduty   Paris_Gentle_Mates js/palmares-call-of-duty.js  Call of Duty League|Invitational|Esports World Cup
+          rocketleague Gentle_Mates/Results         js/palmares-rocket-league.js
+          valorant     Gentle_Mates_GC/Results      js/palmares-valorant-gc.js
+          callofduty   Paris_Gentle_Mates/Results   js/palmares-call-of-duty.js  Call of Duty League|Invitational|Esports World Cup
+          fortnite     Gentle_Mates/Player_Results  js/palmares-fortnite.js      Major [0-9]+: [^-]+ - Grand Finals|Global Championship(?! Last)|Esports World Cup
           "
           premier=1
           echo "$equipes" | while read -r wiki page fichier filtre; do
@@ -56,9 +58,11 @@ jobs:
             premier=0
             curl -sSf --compressed \
               -A "gentle-stats/1.0 (https://github.com/${{ github.repository }})" \
-              "https://liquipedia.net/$wiki/api.php?action=parse&page=$page/Results&prop=text&format=json&formatversion=2" \
+              "https://liquipedia.net/$wiki/api.php?action=parse&page=$page&prop=text&format=json&formatversion=2" \
               -o "$RUNNER_TEMP/resultats.json"
-            perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" "https://liquipedia.net/$wiki/$page/Results" "$filtre" > "$RUNNER_TEMP/palmares.js"
+            # les résultats Fortnite servent aussi aux stats des joueurs
+            [ "$wiki" = fortnite ] && cp "$RUNNER_TEMP/resultats.json" "$RUNNER_TEMP/fortnite-resultats.json"
+            perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" "https://liquipedia.net/$wiki/$page" "$filtre" > "$RUNNER_TEMP/palmares.js"
             mv "$RUNNER_TEMP/palmares.js" "$fichier"
           done
 
@@ -80,12 +84,18 @@ jobs:
         continue-on-error: true
         run: perl scripts/maj-stats-codmunity.pl
 
+      - name: Mettre à jour les stats Fortnite depuis Liquipedia
+        id: stats_fn
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: perl scripts/maj-stats-fortnite.pl "$RUNNER_TEMP/fortnite-resultats.json"
+
       - name: Enregistrer les données si elles ont changé
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add js/palmares-*.js js/stats-*.js data/*-matchs.json img/agents
+          git add js/palmares-*.js js/stats-*.js data/*.json img/agents
           git diff --cached --quiet || (git commit -m "Mise à jour automatique des palmarès et des stats" && git push)
 
       - uses: actions/configure-pages@v6
@@ -107,10 +117,11 @@ jobs:
 
       # Le site est publié, mais la tâche passe au rouge pour signaler la source en échec.
       - name: Signaler une mise à jour échouée
-        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure' || needs.preparation.outputs.stats_vlr == 'failure' || needs.preparation.outputs.stats_cod == 'failure'
+        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure' || needs.preparation.outputs.stats_vlr == 'failure' || needs.preparation.outputs.stats_cod == 'failure' || needs.preparation.outputs.stats_fn == 'failure'
         run: |
           echo "Palmarès (Liquipedia) : ${{ needs.preparation.outputs.palmares }}"
           echo "Stats (sarpbc.org) : ${{ needs.preparation.outputs.stats }}"
           echo "Stats Valorant (VLR.gg) : ${{ needs.preparation.outputs.stats_vlr }}"
           echo "Stats Call of Duty (codmunity.gg) : ${{ needs.preparation.outputs.stats_cod }}"
+          echo "Stats Fortnite (Liquipedia) : ${{ needs.preparation.outputs.stats_fn }}"
           exit 1

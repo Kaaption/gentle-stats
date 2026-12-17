@@ -4,6 +4,7 @@
 #
 # Utilisation : perl scripts/maj-palmares.pl resultats.json adresse-de-la-page [filtre] > js/palmares-<jeu>.js
 #   filtre (facultatif) : ne garder que les tournois dont le nom correspond, ex. "Call of Duty League|Invitational"
+#   Sur une page "Player_Results" (Fortnite), les joueurs de chaque résultat sont ajoutés.
 use strict;
 use warnings;
 use JSON::PP;
@@ -55,12 +56,19 @@ for my $ligne (split /<tr\b/, $html) {
   my $tournoi = texte($liens[-1]);
   next if defined $filtre && length $filtre && $tournoi !~ /$filtre/i;
 
+  # Joueurs (pages "Player_Results", ex. Fortnite) : noms de la cellule des joueurs
+  my @joueurs;
+  if ($source =~ /Player_Results/ && $ligne =~ /block-players-wrapper(.*?)<\/td>/s) {
+    @joueurs = map { texte($_) } $1 =~ /<span class="name"[^>]*><a [^>]*>([^<]+)<\/a>/g;
+  }
+
   my ($a, $m, $j) = split /-/, $date;
   push @resultats, {
     place   => $LIBELLES{$code},
     tournoi => $tournoi,
     date    => "$j/$m/$a",
     iso     => $date,
+    (@joueurs ? (joueurs => \@joueurs) : ()),
   };
 }
 
@@ -68,7 +76,9 @@ for my $ligne (split /<tr\b/, $html) {
 die "Aucun résultat trouvé : la page Liquipedia a peut-être changé de format\n"
   unless @resultats;
 
-@resultats = sort { $b->{iso} cmp $a->{iso} } @resultats;
+# Du plus récent au plus ancien ; pour un même tournoi le même jour, la meilleure place d'abord
+my %ORDRE = ('1er' => 1, '2eme' => 2, '3eme' => 3, '3-4eme' => 4);
+@resultats = sort { $b->{iso} cmp $a->{iso} || $a->{tournoi} cmp $b->{tournoi} || $ORDRE{ $a->{place} } <=> $ORDRE{ $b->{place} } } @resultats;
 
 my $json = JSON::PP->new->utf8->canonical;
 binmode STDOUT, ':raw';
