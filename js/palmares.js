@@ -8,15 +8,22 @@ const DEBUT_SAISON = "2026-11-02";
 const annee = Number(DEBUT_SAISON.slice(0, 4));
 document.getElementById("titre-saison").textContent = `Saison ${annee}/${annee + 1}`;
 
+// Contenu de chaque colonne, selon son en-tête (les colonnes Jeu et Joueurs n'existent que sur certaines pages)
+const COLONNES = {
+  "Place": (r) => r.place,
+  "Événement": (r) => r.tournoi,
+  "Jeu": (r) => r.jeu || "",
+  "Joueurs": (r) => (r.joueurs || []).join(", "),
+  "Date": (r) => r.date,
+};
+
 function remplir(idTableau, resultats) {
   const tbody = document.getElementById(idTableau);
-  const avecJoueurs = [...tbody.closest("table").querySelectorAll("th")].some((th) => th.textContent === "Joueurs");
+  const entetes = [...tbody.closest("table").querySelectorAll("th")].map((th) => th.textContent);
   tbody.innerHTML = "";
   for (const r of resultats) {
     const tr = document.createElement("tr");
-    // Colonne "Joueurs" seulement si la page en a une (Fortnite)
-    const colonnes = avecJoueurs ? [r.place, r.tournoi, (r.joueurs || []).join(", "), r.date] : [r.place, r.tournoi, r.date];
-    for (const valeur of colonnes) {
+    for (const valeur of entetes.map((nom) => (COLONNES[nom] || (() => ""))(r))) {
       const td = document.createElement("td");
       td.textContent = valeur;
       tr.appendChild(td);

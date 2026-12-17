@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FGC – Gentle Stats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gentle Stats</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+
+        <div class="has-dropdown">
+          <a href="#" class="active" aria-haspopup="true">Jeux</a>
+          <ul class="dropdown">
+            <li><a href="call-of-duty.html">Call of Duty</a></li>
+            <li><a href="fgc.html">FGC</a></li>
+            <li><a href="fortnite.html">Fortnite</a></li>
+            <li><a href="rocket-league.html">Rocket League</a></li>
+            <li><a href="valorant.html">Valorant</a></li>
+            <li><a href="valorant-gc.html">Valorant GC</a></li>
+          </ul>
+        </div>
+
+        <a href="#">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>FGC</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container roster">
+
+        <div class="roster-block">
+          <h2>Joueurs</h2>
+          <div class="cards">
+          <a class="card-link" href="joueurs/wawa.html">
+            <figure class="card">
+              <img src="img/fgc/wawa.jpg" alt="Wawa" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Wawa</figcaption>
+            </figure>
+          </a>
+          </div>
+        </div>
+
+        <div class="roster-block">
+          <h2>Head Of</h2>
+          <div class="cards">
+          <a class="card-link" href="joueurs/rza.html">
+            <figure class="card">
+              <img src="img/fgc/rza.jpg" alt="RZA" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>RZA</figcaption>
+            </figure>
+          </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Palmarès</h2>
+
+        <h3 id="titre-saison">Saison 2026/2027</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Jeu</th>
+                <th>Joueurs</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-saison"></tbody>
+          </table>
+        </div>
+
+        <h3>Saisons précédentes</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Jeu</th>
+                <th>Joueurs</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-precedents"></tbody>
+          </table>
+        </div>
+
+        <p class="source">Source : <a href="https://liquipedia.net/fighters/Gentle_Mates">Liquipedia</a> (CC-BY-SA 3.0), mis à jour chaque jour.<br>
+          Tops 1 à 4 de chaque joueur FGC depuis son arrivée chez Gentle Mates, hors showmatchs.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/palmares-fgc.js"></script>
+  <script src="js/palmares.js"></script>
+
+</body>
+</html>

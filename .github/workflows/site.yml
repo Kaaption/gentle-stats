@@ -32,6 +32,7 @@ jobs:
       stats_vlr: ${{ steps.stats_vlr.outcome }}
       stats_cod: ${{ steps.stats_cod.outcome }}
       stats_fn: ${{ steps.stats_fn.outcome }}
+      stats_fgc: ${{ steps.stats_fgc.outcome }}
     steps:
       - uses: actions/checkout@v7
 
@@ -72,6 +73,10 @@ jobs:
             perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" "https://liquipedia.net/$wiki/$page" "$filtre" "$tout" > "$RUNNER_TEMP/palmares.js"
             mv "$RUNNER_TEMP/palmares.js" "$fichier"
           done
+          # FGC : pas de page de résultats d'équipe sur Liquipedia, le script lit celle de chaque joueur
+          # (il attend lui-même 30 s avant chaque requête "parse")
+          perl scripts/maj-palmares-fgc.pl "$RUNNER_TEMP/fgc-participations.json" > "$RUNNER_TEMP/palmares.js"
+          mv "$RUNNER_TEMP/palmares.js" js/palmares-fgc.js
 
       - name: Mettre à jour les stats des joueurs depuis sarpbc.org
         id: stats
@@ -96,6 +101,12 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: perl scripts/maj-stats-fortnite.pl "$RUNNER_TEMP/fortnite-resultats.json"
+
+      - name: Mettre à jour les stats FGC depuis Liquipedia
+        id: stats_fgc
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: perl scripts/maj-stats-fgc.pl "$RUNNER_TEMP/fgc-participations.json"
 
       - name: Enregistrer les données si elles ont changé
         if: github.event_name != 'push'
@@ -124,11 +135,12 @@ jobs:
 
       # Le site est publié, mais la tâche passe au rouge pour signaler la source en échec.
       - name: Signaler une mise à jour échouée
-        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure' || needs.preparation.outputs.stats_vlr == 'failure' || needs.preparation.outputs.stats_cod == 'failure' || needs.preparation.outputs.stats_fn == 'failure'
+        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure' || needs.preparation.outputs.stats_vlr == 'failure' || needs.preparation.outputs.stats_cod == 'failure' || needs.preparation.outputs.stats_fn == 'failure' || needs.preparation.outputs.stats_fgc == 'failure'
         run: |
           echo "Palmarès (Liquipedia) : ${{ needs.preparation.outputs.palmares }}"
           echo "Stats (sarpbc.org) : ${{ needs.preparation.outputs.stats }}"
           echo "Stats Valorant (VLR.gg) : ${{ needs.preparation.outputs.stats_vlr }}"
           echo "Stats Call of Duty (codmunity.gg) : ${{ needs.preparation.outputs.stats_cod }}"
           echo "Stats Fortnite (Liquipedia) : ${{ needs.preparation.outputs.stats_fn }}"
+          echo "Stats FGC (Liquipedia) : ${{ needs.preparation.outputs.stats_fgc }}"
           exit 1

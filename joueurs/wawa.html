@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wawa – Gentle Stats</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">Gentle Stats</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+
+        <div class="has-dropdown">
+          <a href="#" class="active" aria-haspopup="true">Jeux</a>
+          <ul class="dropdown">
+            <li><a href="../call-of-duty.html">Call of Duty</a></li>
+            <li><a href="../fgc.html">FGC</a></li>
+            <li><a href="../fortnite.html">Fortnite</a></li>
+            <li><a href="../rocket-league.html">Rocket League</a></li>
+            <li><a href="../valorant.html">Valorant</a></li>
+            <li><a href="../valorant-gc.html">Valorant GC</a></li>
+          </ul>
+        </div>
+
+        <a href="#">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>Wawa</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container player">
+
+        <div class="player-id">
+          <img class="player-photo" src="../img/fgc/wawa.jpg" alt="Wawa" onerror="this.onerror=null; this.src='../img/silhouette.svg'">
+          <p class="player-pseudo">Wawa</p>
+          <p class="player-name">Marwan Berthe</p>
+          <p class="player-nickname">“L’arme Nucléaire”</p>
+          <div class="player-flags">
+            <img class="player-flag" src="../img/drapeaux/fr.svg" alt="France" title="France">
+          </div>
+        </div>
+
+        <div class="player-main">
+
+          <div class="player-stats" data-player="wawa" data-jeu="2XKO" data-page="Wawa">
+            <h2>Statistiques</h2>
+            <div class="stats-mode">
+              <h3>2XKO</h3>
+              <dl class="stats">
+                <div class="stat"><dt>Matchs gagnés</dt><dd data-stat="gagnees">–</dd></div>
+                <div class="stat"><dt>Matchs perdus</dt><dd data-stat="perdues">–</dd></div>
+                <div class="stat"><dt>Taux de victoire</dt><dd data-stat="taux">–</dd><dd class="stat-part">matchs</dd></div>
+                <div class="stat"><dt>BO gagnés</dt><dd data-stat="bo_gagnes">–</dd></div>
+                <div class="stat"><dt>BO perdus</dt><dd data-stat="bo_perdus">–</dd></div>
+                <div class="stat"><dt>Taux de victoire</dt><dd data-stat="taux_bo">–</dd><dd class="stat-part">BO</dd></div>
+              </dl>
+            </div>
+            <p class="source"></p>
+          </div>
+
+          <div class="player-socials">
+            <h2>Réseaux sociaux</h2>
+            <ul class="socials">
+              <li><a class="social social-x" href="https://x.com/Wawa_FGC" target="_blank" rel="noopener"><img src="../img/reseaux/x.svg" alt="">X</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p><a href="../fgc.html">← Retour à la FGC</a></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/stats-fgc.js"></script>
+  <script src="../js/fgc.js"></script>
+
+</body>
+</html>

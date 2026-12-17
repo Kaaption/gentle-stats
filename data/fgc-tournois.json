@@ -1,0 +1,145 @@
+{
+   "Battle_Coliseum/2026/2XKO|Wawa" : {
+      "bo_gagnes" : 4,
+      "bo_perdus" : 0,
+      "gagnees" : 10,
+      "iso" : "2026-11-22",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Battle_Coliseum/2026/2XKO",
+      "perdues" : 2,
+      "tournoi" : "Battle Coliseum 2026"
+   },
+   "Evolution_Championship_Series/2026/2XKO|Wawa" : {
+      "bo_gagnes" : 4,
+      "bo_perdus" : 2,
+      "gagnees" : 9,
+      "iso" : "2026-06-28",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Evolution_Championship_Series/2026/2XKO",
+      "perdues" : 5,
+      "tournoi" : "Evolution Championship Series 2026"
+   },
+   "Evolution_Championship_Series/2026/France/2XKO|Wawa" : {
+      "bo_gagnes" : 1,
+      "bo_perdus" : 2,
+      "gagnees" : 2,
+      "iso" : "2026-10-10",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Evolution_Championship_Series/2026/France/2XKO",
+      "perdues" : 5,
+      "tournoi" : "Evolution Championship Series: France 2026"
+   },
+   "Evolution_Championship_Series/2026/Japan/2XKO|Wawa" : {
+      "bo_gagnes" : 4,
+      "bo_perdus" : 2,
+      "gagnees" : 9,
+      "iso" : "2026-05-01",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Evolution_Championship_Series/2026/Japan/2XKO",
+      "perdues" : 6,
+      "tournoi" : "Evolution Championship Series: Japan 2026"
+   },
+   "Frosty_Faustings/2026/2XKO|Wawa" : {
+      "bo_gagnes" : 2,
+      "bo_perdus" : 1,
+      "gagnees" : 5,
+      "iso" : "2026-02-01",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Frosty_Faustings/2026/2XKO",
+      "perdues" : 2,
+      "tournoi" : "Frosty Faustings XVIII"
+   },
+   "Galaxian_Explosion/Dark_Resurrection/3/2XKO|Wawa" : {
+      "bo_gagnes" : 3,
+      "bo_perdus" : 2,
+      "gagnees" : 8,
+      "iso" : "2026-02-22",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Galaxian_Explosion/Dark_Resurrection/3/2XKO",
+      "perdues" : 8,
+      "tournoi" : "Galaxian Explosion: Dark Resurrection III"
+   },
+   "MINDSET/2025/2XKO|Wawa" : {
+      "bo_gagnes" : 4,
+      "bo_perdus" : 0,
+      "gagnees" : 9,
+      "iso" : "2025-11-29",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "MINDSET/2025/2XKO",
+      "perdues" : 3,
+      "tournoi" : "MINDSET 2025"
+   },
+   "MINDSET/2026/2XKO|Wawa" : {
+      "bo_gagnes" : 4,
+      "bo_perdus" : 0,
+      "gagnees" : 10,
+      "iso" : "2026-11-29",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "MINDSET/2026/2XKO",
+      "perdues" : 3,
+      "tournoi" : "MINDSET 2026"
+   },
+   "Red_Bull_Knockout/2026|Wawa" : {
+      "bo_gagnes" : 2,
+      "bo_perdus" : 2,
+      "gagnees" : 6,
+      "iso" : "2026-05-16",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Red_Bull_Knockout/2026",
+      "perdues" : 5,
+      "tournoi" : "Red Bull Knockout"
+   },
+   "The_MIXUP/2026/2XKO|Wawa" : {
+      "bo_gagnes" : 4,
+      "bo_perdus" : 2,
+      "gagnees" : 9,
+      "iso" : "2026-06-14",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "The_MIXUP/2026/2XKO",
+      "perdues" : 5,
+      "tournoi" : "The MIXUP 2026"
+   },
+   "Ultimate_Fighting_Arena/2026/2XKO|Wawa" : {
+      "bo_gagnes" : 2,
+      "bo_perdus" : 2,
+      "gagnees" : 6,
+      "iso" : "2026-09-13",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Ultimate_Fighting_Arena/2026/2XKO",
+      "perdues" : 4,
+      "tournoi" : "Ultimate Fighting Arena 2026"
+   },
+   "Ultimate_Montreal_Airdashers/2026/2XKO|Wawa" : {
+      "bo_gagnes" : 4,
+      "bo_perdus" : 0,
+      "gagnees" : 10,
+      "iso" : "2026-08-23",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Ultimate_Montreal_Airdashers/2026/2XKO",
+      "perdues" : 0,
+      "tournoi" : "Ultimate Montreal Airdashers 2026"
+   },
+   "Viennality/2026/2XKO|Wawa" : {
+      "bo_gagnes" : 2,
+      "bo_perdus" : 2,
+      "gagnees" : 6,
+      "iso" : "2026-03-29",
+      "jeu" : "2XKO",
+      "joueur" : "Wawa",
+      "page" : "Viennality/2026/2XKO",
+      "perdues" : 8,
+      "tournoi" : "viennality XL"
+   }
+}

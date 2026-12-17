@@ -6,6 +6,7 @@
 # Utilisation : perl scripts/maj-palmares.pl resultats.json adresse-de-la-page [filtre] [tout] > js/palmares-<jeu>.js
 #   filtre (facultatif) : ne garder que les tournois dont le nom correspond, ex. "Call of Duty League|Invitational"
 #   tout (facultatif) : tournois dont on garde tous les classements, pas seulement les tops, ex. "VCT|Game Changers"
+#   Les showmatchs sont toujours ignorés.
 #   Sur une page "Player_Results" (Fortnite), les joueurs de chaque résultat sont ajoutés.
 use strict;
 use warnings;
@@ -56,6 +57,7 @@ for my $ligne (split /<tr\b/, $html) {
   my @liens = $ligne =~ /<td[^>]*data-sort-value="[^"]*"><a [^>]*>([^<]+)<\/a><\/td>/g;
   next unless @liens >= 2;
   my $tournoi = texte($liens[-1]);
+  next if texte($liens[0]) eq 'Showmatch';
   next if defined $filtre && length $filtre && $tournoi !~ /$filtre/i;
   # Tops 1, 2, 3 et 3-4, sauf pour les tournois dont on garde tous les classements
   my $top = "@chiffres" =~ /^(1|2|3|3 4)$/;
