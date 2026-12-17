@@ -47,6 +47,7 @@ jobs:
           equipes="
           rocketleague Gentle_Mates/Results         js/palmares-rocket-league.js
           valorant     Gentle_Mates_GC/Results      js/palmares-valorant-gc.js
+          valorant     Gentle_Mates/Results         js/palmares-valorant.js      VCT|VALORANT Masters|VALORANT Champions|Esports World Cup|Challengers [0-9]+ France
           callofduty   Paris_Gentle_Mates/Results   js/palmares-call-of-duty.js  Call of Duty League|Invitational|Esports World Cup
           fortnite     Gentle_Mates/Player_Results  js/palmares-fortnite.js      Major [0-9]+: [^-]+ - Grand Finals|Global Championship(?! Last)|Esports World Cup
           "
@@ -62,7 +63,13 @@ jobs:
               -o "$RUNNER_TEMP/resultats.json"
             # les résultats Fortnite servent aussi aux stats des joueurs
             [ "$wiki" = fortnite ] && cp "$RUNNER_TEMP/resultats.json" "$RUNNER_TEMP/fortnite-resultats.json"
-            perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" "https://liquipedia.net/$wiki/$page" "$filtre" > "$RUNNER_TEMP/palmares.js"
+            # Tournois dont on garde tous les classements, pas seulement les tops (Valorant : VCT et Game Changers)
+            case "$fichier" in
+              js/palmares-valorant.js)    tout='VCT|VALORANT Masters|VALORANT Champions|Esports World Cup(?!.*Qualifier)' ;;
+              js/palmares-valorant-gc.js) tout='VCT|Game Changers' ;;
+              *)                          tout='' ;;
+            esac
+            perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" "https://liquipedia.net/$wiki/$page" "$filtre" "$tout" > "$RUNNER_TEMP/palmares.js"
             mv "$RUNNER_TEMP/palmares.js" "$fichier"
           done
 

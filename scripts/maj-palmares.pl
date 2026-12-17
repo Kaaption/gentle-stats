@@ -1,9 +1,11 @@
 #!/usr/bin/perl
 # Transforme la réponse de l'API Liquipedia (page "<équipe>/Results")
-# en fichier js/palmares-<jeu>.js, avec uniquement les top 1, 2, 3 et 3-4.
+# en fichier js/palmares-<jeu>.js, avec uniquement les top 1, 2, 3 et 3-4
+# (ou tous les classements pour les tournois choisis).
 #
-# Utilisation : perl scripts/maj-palmares.pl resultats.json adresse-de-la-page [filtre] > js/palmares-<jeu>.js
+# Utilisation : perl scripts/maj-palmares.pl resultats.json adresse-de-la-page [filtre] [tout] > js/palmares-<jeu>.js
 #   filtre (facultatif) : ne garder que les tournois dont le nom correspond, ex. "Call of Duty League|Invitational"
+#   tout (facultatif) : tournois dont on garde tous les classements, pas seulement les tops, ex. "VCT|Game Changers"
 #   Sur une page "Player_Results" (Fortnite), les joueurs de chaque résultat sont ajoutés.
 use strict;
 use warnings;
@@ -12,6 +14,7 @@ use JSON::PP;
 my $fichier = shift or die "Indique le fichier JSON de Liquipedia\n";
 my $source  = shift // 'https://liquipedia.net/rocketleague/Gentle_Mates/Results';
 my $filtre  = shift;
+my $tout    = shift;
 open my $fh, '<:raw', $fichier or die "Impossible d'ouvrir $fichier : $!\n";
 my $brut = do { local $/; <$fh> };
 close $fh;
@@ -19,7 +22,11 @@ close $fh;
 my $html = JSON::PP->new->utf8->decode($brut)->{parse}{text}
   or die "Réponse Liquipedia inattendue (pas de champ parse.text)\n";
 
-my %LIBELLES = ('1' => '1er', '2' => '2eme', '3' => '3eme', '3-4' => '3-4eme');
+# "1st" -> 1er, "2nd" -> 2eme, "3rd - 4th" -> 3-4eme, "13th - 16th" -> 13-16eme
+sub libelle {
+  my @n = shift =~ /(\d+)/g;
+  return @n == 1 && $n[0] == 1 ? '1er' : join('-', @n) . 'eme';
+}
 
 sub texte {
   my $t = shift;
@@ -41,13 +48,8 @@ for my $ligne (split /<tr\b/, $html) {
   my ($place) = $ligne =~ /placement-text">(.*?)<\/span>/ or next;
   $place = texte($place);
 
-  # "1st" -> 1, "2nd" -> 2, "3rd" -> 3, "3rd - 4th" -> 3-4 ; le reste est ignoré
-  my $code;
-  if    ($place =~ /^1st$/)            { $code = '1' }
-  elsif ($place =~ /^2nd$/)            { $code = '2' }
-  elsif ($place =~ /^3rd$/)            { $code = '3' }
-  elsif ($place =~ /^3rd - 4th$/)      { $code = '3-4' }
-  else                                 { next }
+  # Chiffres de la place ("13th - 16th" -> 13, 16) ; les places sans chiffre ("W") sont ignorées
+  my @chiffres = $place =~ /(\d+)/g or next;
 
   # Nom du tournoi : dernière cellule triable qui ne contient qu'un lien texte
   # (la première est le tier : "S-Tier", "Qualifier"...)
@@ -55,6 +57,9 @@ for my $ligne (split /<tr\b/, $html) {
   next unless @liens >= 2;
   my $tournoi = texte($liens[-1]);
   next if defined $filtre && length $filtre && $tournoi !~ /$filtre/i;
+  # Tops 1, 2, 3 et 3-4, sauf pour les tournois dont on garde tous les classements
+  my $top = "@chiffres" =~ /^(1|2|3|3 4)$/;
+  next unless $top || (defined $tout && length $tout && $tournoi =~ /$tout/i);
 
   # Joueurs (pages "Player_Results", ex. Fortnite) : noms de la cellule des joueurs
   my @joueurs;
@@ -64,7 +69,8 @@ for my $ligne (split /<tr\b/, $html) {
 
   my ($a, $m, $j) = split /-/, $date;
   push @resultats, {
-    place   => $LIBELLES{$code},
+    place   => libelle($place),
+    rang    => $chiffres[0],
     tournoi => $tournoi,
     date    => "$j/$m/$a",
     iso     => $date,
@@ -77,13 +83,13 @@ die "Aucun résultat trouvé : la page Liquipedia a peut-être changé de format
   unless @resultats;
 
 # Du plus récent au plus ancien ; pour un même tournoi le même jour, la meilleure place d'abord
-my %ORDRE = ('1er' => 1, '2eme' => 2, '3eme' => 3, '3-4eme' => 4);
-@resultats = sort { $b->{iso} cmp $a->{iso} || $a->{tournoi} cmp $b->{tournoi} || $ORDRE{ $a->{place} } <=> $ORDRE{ $b->{place} } } @resultats;
+@resultats = sort { $b->{iso} cmp $a->{iso} || $a->{tournoi} cmp $b->{tournoi} || $a->{rang} <=> $b->{rang} } @resultats;
 
 my $json = JSON::PP->new->utf8->canonical;
 binmode STDOUT, ':raw';
 print "// Fichier généré automatiquement depuis Liquipedia : ne pas modifier à la main.\n";
 print "// Source : $source (CC-BY-SA 3.0)\n";
 print "const PALMARES = [\n";
+delete $_->{rang} for @resultats;   # ne sert qu'au tri
 print "  ", $json->encode($_), ",\n" for @resultats;
 print "];\n";
