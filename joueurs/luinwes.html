@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luinwes – Gentle Stats</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">Gentle Stats</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+
+        <div class="has-dropdown">
+          <a href="#" class="active" aria-haspopup="true">Jeux</a>
+          <ul class="dropdown">
+            <li><a href="../call-of-duty.html">Call of Duty</a></li>
+            <li><a href="../fgc.html">FGC</a></li>
+            <li><a href="../fortnite.html">Fortnite</a></li>
+            <li><a href="../rocket-league.html">Rocket League</a></li>
+            <li><a href="../valorant.html">Valorant</a></li>
+            <li><a href="../valorant-gc.html">Valorant GC</a></li>
+          </ul>
+        </div>
+
+        <a href="../a-propos.html">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>Luinwes</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container player">
+
+        <div class="player-id">
+          <img class="player-photo" src="../img/valorant/luinwes.jpg" alt="Luinwes" onerror="this.onerror=null; this.src='../img/silhouette.svg'">
+          <p class="player-pseudo">Luinwes</p>
+          <p class="player-name">Sinan Koyuncu</p>
+          <div class="player-flags">
+            <img class="player-flag" src="../img/drapeaux/tr.svg" alt="Turquie" title="Turquie">
+          </div>
+        </div>
+
+        <div class="player-main">
+
+          <div class="player-socials">
+            <h2>Réseaux sociaux</h2>
+            <ul class="socials">
+              <li><a class="social social-x" href="https://x.com/Luinwess" target="_blank" rel="noopener"><img src="../img/reseaux/x.svg" alt="">X</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p><a id="retour" href="../valorant.html">← Retour</a></p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Luinwes est sur deux pages : "Retour" ramène à Valorant GC si on vient de là, sinon à Valorant
+    if (new URLSearchParams(location.search).get("de") === "valorant-gc") {
+      document.getElementById("retour").href = "../valorant-gc.html";
+    }
+  </script>
+
+</body>
+</html>
