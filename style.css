@@ -504,3 +504,18 @@ a {
   margin-top: 1rem;
   font-style: italic;
 }
+
+/* Page À propos */
+.about p + p {
+  margin-top: 1rem;
+}
+
+.about ul {
+  max-width: 65ch;
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.about li + li {
+  margin-top: 0.5rem;
+}
