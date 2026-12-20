@@ -486,6 +486,7 @@ a {
 }
 
 .palmares td:first-child {
+  white-space: nowrap;   /* "13-16eme" sur une seule ligne */
   width: 6rem;
   font-weight: 700;
 }
