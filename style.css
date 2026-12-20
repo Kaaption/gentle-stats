@@ -380,6 +380,33 @@ a {
 .socials .social-twitch    { background: #9146ff; }
 .socials .social-x         { background: #000000; }
 .socials .social-instagram { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4); }
+.socials .social-tiktok    { background: #000000; }
+.socials .social-discord   { background: #5865f2; }
+.socials .social-threads   { background: #000000; }
+.socials .social-linkedin  { background: #0a66c2; }
+
+/* Page News : bouton vers la boutique officielle */
+.shop-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 3rem;
+  font-family: "Archivo Titres", system-ui, "Segoe UI", Arial, sans-serif;
+  font-style: italic;
+  font-weight: 900;
+  font-size: 2.2rem;
+  line-height: 1.2;
+  color: var(--black);
+  text-decoration: none;
+  background: var(--pink);
+  border: 3px solid var(--black);
+  border-radius: 0.75rem;
+  transition: transform 0.15s ease;
+}
+
+.shop-button:hover,
+.shop-button:focus-visible {
+  transform: translateY(-2px);
+}
 
 .stats {
   display: grid;
