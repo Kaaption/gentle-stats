@@ -3,11 +3,14 @@
 # en fichier js/palmares-<jeu>.js, avec uniquement les top 1, 2, 3 et 3-4
 # (ou tous les classements pour les tournois choisis).
 #
-# Utilisation : perl scripts/maj-palmares.pl resultats.json adresse-de-la-page [filtre] [tout] > js/palmares-<jeu>.js
+# Utilisation : perl scripts/maj-palmares.pl resultats.json adresse-de-la-page [filtre] [tout] [depuis] [ecartes] > js/palmares-<jeu>.js
 #   filtre (facultatif) : ne garder que les tournois dont le nom correspond, ex. "Call of Duty League|Invitational"
 #   tout (facultatif) : tournois dont on garde tous les classements, pas seulement les tops, ex. "VCT|Game Changers"
+#   depuis (facultatif) : AAAA-MM-JJ, résultats plus anciens ignorés (joueur arrivé en cours de route, ex. AoE)
+#   ecartes (facultatif) : catégories Liquipedia ignorées, ex. "Qualifier|Weekly"
 #   Les showmatchs sont toujours ignorés.
 #   Sur une page "Player_Results" (Fortnite), les joueurs de chaque résultat sont ajoutés.
+#   Sur le wiki TFT aussi (jeu individuel), avec le nom actuel du joueur et non le pseudo utilisé ce jour-là.
 use strict;
 use warnings;
 use JSON::PP;
@@ -16,6 +19,8 @@ my $fichier = shift or die "Indique le fichier JSON de Liquipedia\n";
 my $source  = shift // 'https://liquipedia.net/rocketleague/Gentle_Mates/Results';
 my $filtre  = shift;
 my $tout    = shift;
+my $depuis  = shift // '';
+my $ecartes = shift // '';
 open my $fh, '<:raw', $fichier or die "Impossible d'ouvrir $fichier : $!\n";
 my $brut = do { local $/; <$fh> };
 close $fh;
@@ -57,7 +62,9 @@ for my $ligne (split /<tr\b/, $html) {
   my @liens = $ligne =~ /<td[^>]*data-sort-value="[^"]*"><a [^>]*>([^<]+)<\/a><\/td>/g;
   next unless @liens >= 2;
   my $tournoi = texte($liens[-1]);
-  next if texte($liens[0]) eq 'Showmatch';
+  my $categorie = texte($liens[0]);
+  next if $categorie eq 'Showmatch' || (length $ecartes && $categorie =~ /^(?:$ecartes)$/);
+  next if $date lt $depuis;
   next if defined $filtre && length $filtre && $tournoi !~ /$filtre/i;
   # Tops 1, 2, 3 et 3-4, sauf pour les tournois dont on garde tous les classements
   my $top = "@chiffres" =~ /^(1|2|3|3 4)$/;
@@ -67,6 +74,9 @@ for my $ligne (split /<tr\b/, $html) {
   my @joueurs;
   if ($source =~ /Player_Results/ && $ligne =~ /block-players-wrapper(.*?)<\/td>/s) {
     @joueurs = map { texte($_) } $1 =~ /<span class="name"[^>]*><a [^>]*>([^<]+)<\/a>/g;
+  }
+  elsif ($source =~ m{/tft/} && $ligne =~ /block-player(.*?)<\/td>/s) {
+    @joueurs = map { texte($_) } $1 =~ /<span class="name"[^>]*><a [^>]*title="([^"]+)"/g;
   }
 
   my ($a, $m, $j) = split /-/, $date;

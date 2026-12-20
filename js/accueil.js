@@ -7,7 +7,7 @@ for (const r of DERNIERS_PODIUMS) {
   const jeu = document.createElement("a");
   jeu.href = r.page;
   jeu.textContent = r.jeu;
-  // Les joueurs ne sont connus que pour la FGC et Fortnite
+  // Les joueurs ne sont connus que pour la FGC, Fortnite et TFT
   const joueurs = r.joueurs && r.joueurs.length ? ` (${r.joueurs.join(", ")})` : "";
   for (const contenu of [[r.place], [r.tournoi], [jeu, joueurs], [r.date]]) {
     const td = document.createElement("td");

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TFT – Gentle Stats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gentle Stats</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+
+        <div class="has-dropdown">
+          <a href="#" class="active" aria-haspopup="true">Jeux</a>
+          <ul class="dropdown">
+            <li><a href="aoe.html">AoE</a></li>
+            <li><a href="call-of-duty.html">Call of Duty</a></li>
+            <li><a href="fgc.html">FGC</a></li>
+            <li><a href="fortnite.html">Fortnite</a></li>
+            <li><a href="rainbow-6.html">Rainbow 6</a></li>
+            <li><a href="rocket-league.html">Rocket League</a></li>
+            <li><a href="tft.html">TFT</a></li>
+            <li><a href="valorant.html">Valorant</a></li>
+            <li><a href="valorant-gc.html">Valorant GC</a></li>
+            <li><a href="warzone.html">Warzone</a></li>
+          </ul>
+        </div>
+
+        <a href="a-propos.html">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>TFT</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container roster">
+
+        <div class="roster-block">
+          <h2>Joueurs</h2>
+          <div class="cards">
+          <a class="card-link" href="joueurs/l3scoco.html">
+            <figure class="card">
+              <img src="img/tft/l3scoco.jpg" alt="L3SCoco" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>L3SCoco</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/jedusor.html">
+            <figure class="card">
+              <img src="img/tft/jedusor.jpg" alt="Jedusor" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Jedusor</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/double61.html">
+            <figure class="card">
+              <img src="img/tft/double61.jpg" alt="Double61" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Double61</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/gobosteur.html">
+            <figure class="card">
+              <img src="img/tft/gobosteur.jpg" alt="Gobosteur" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Gobosteur</figcaption>
+            </figure>
+          </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Palmarès</h2>
+
+        <h3 id="titre-saison">Saison 2026/2027</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Joueurs</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-saison"></tbody>
+          </table>
+        </div>
+
+        <h3>Saisons précédentes</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Joueurs</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-precedents"></tbody>
+          </table>
+        </div>
+
+        <p class="source">Source : <a href="https://liquipedia.net/tft/Gentle_Mates/Results">Liquipedia</a> (CC-BY-SA 3.0), mis à jour chaque jour.<br>
+          Sans les qualifications, les petits tournois et les showmatchs.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/palmares-tft.js"></script>
+  <script src="js/palmares.js"></script>
+
+</body>
+</html>

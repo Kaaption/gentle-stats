@@ -11,12 +11,15 @@ my $NOMBRE = 8;   # lignes affichées
 
 # fichier du palmarès => nom affiché et page du site
 my %JEUX = (
+  'aoe'           => 'AoE',
   'call-of-duty'  => 'Call of Duty',
   'fgc'           => 'FGC',
   'fortnite'      => 'Fortnite',
   'rocket-league' => 'Rocket League',
+  'tft'           => 'TFT',
   'valorant'      => 'Valorant',
   'valorant-gc'   => 'Valorant GC',
+  'warzone'       => 'Warzone',
 );
 
 my @podiums;

@@ -33,6 +33,7 @@ jobs:
       stats_cod: ${{ steps.stats_cod.outcome }}
       stats_fn: ${{ steps.stats_fn.outcome }}
       stats_fgc: ${{ steps.stats_fgc.outcome }}
+      stats_aoe: ${{ steps.stats_aoe.outcome }}
     steps:
       - uses: actions/checkout@v7
 
@@ -50,6 +51,8 @@ jobs:
           valorant     Gentle_Mates_GC/Results      js/palmares-valorant-gc.js
           valorant     Gentle_Mates/Results         js/palmares-valorant.js      VCT|VALORANT Masters|VALORANT Champions|Esports World Cup|Challengers [0-9]+ France
           callofduty   Paris_Gentle_Mates/Results   js/palmares-call-of-duty.js  Call of Duty League|Invitational|Esports World Cup
+          ageofempires MarineLorD/Results           js/palmares-aoe.js
+          tft          Gentle_Mates/Results         js/palmares-tft.js
           fortnite     Gentle_Mates/Player_Results  js/palmares-fortnite.js      Major [0-9]+: [^-]+ - Grand Finals|Global Championship(?! Last)|Esports World Cup
           "
           premier=1
@@ -70,13 +73,21 @@ jobs:
               js/palmares-valorant-gc.js) tout='VCT|Game Changers' ;;
               *)                          tout='' ;;
             esac
-            perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" "https://liquipedia.net/$wiki/$page" "$filtre" "$tout" > "$RUNNER_TEMP/palmares.js"
+            # AoE : page d'un joueur, donc seulement depuis son arrivée chez M8 et sans les petits tournois
+            depuis=''; ecartes=''
+            if [ "$fichier" = js/palmares-aoe.js ]; then depuis=2024-03-22; ecartes='Qualifier|Weekly|Monthly|Misc'; fi
+            # TFT : "Weekly" est gardé, c'est le circuit officiel (TFT Pro Circuit)
+            if [ "$fichier" = js/palmares-tft.js ]; then ecartes='Qualifier|Monthly|Misc|[CD]-Tier'; fi
+            perl scripts/maj-palmares.pl "$RUNNER_TEMP/resultats.json" "https://liquipedia.net/$wiki/$page" "$filtre" "$tout" "$depuis" "$ecartes" > "$RUNNER_TEMP/palmares.js"
             mv "$RUNNER_TEMP/palmares.js" "$fichier"
           done
           # FGC : pas de page de résultats d'équipe sur Liquipedia, le script lit celle de chaque joueur
           # (il attend lui-même 30 s avant chaque requête "parse")
           perl scripts/maj-palmares-fgc.pl "$RUNNER_TEMP/fgc-participations.json" > "$RUNNER_TEMP/palmares.js"
           mv "$RUNNER_TEMP/palmares.js" js/palmares-fgc.js
+          # Warzone : lu sur les pages des joueurs, la page de l'équipe est incomplète (30 s avant chaque requête)
+          perl scripts/maj-palmares-warzone.pl > "$RUNNER_TEMP/palmares.js"
+          mv "$RUNNER_TEMP/palmares.js" js/palmares-warzone.js
 
       - name: Mettre à jour les stats des joueurs depuis sarpbc.org
         id: stats
@@ -107,6 +118,12 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: perl scripts/maj-stats-fgc.pl "$RUNNER_TEMP/fgc-participations.json"
+
+      - name: Mettre à jour les stats AoE depuis Liquipedia
+        id: stats_aoe
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: perl scripts/maj-stats-aoe.pl
 
       # sans requête : reprend les palmarès ci-dessus
       - name: Mettre à jour les derniers podiums de l'accueil
@@ -142,7 +159,7 @@ jobs:
 
       # Le site est publié, mais la tâche passe au rouge pour signaler la source en échec.
       - name: Signaler une mise à jour échouée
-        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure' || needs.preparation.outputs.stats_vlr == 'failure' || needs.preparation.outputs.stats_cod == 'failure' || needs.preparation.outputs.stats_fn == 'failure' || needs.preparation.outputs.stats_fgc == 'failure'
+        if: needs.preparation.outputs.palmares == 'failure' || needs.preparation.outputs.stats == 'failure' || needs.preparation.outputs.stats_vlr == 'failure' || needs.preparation.outputs.stats_cod == 'failure' || needs.preparation.outputs.stats_fn == 'failure' || needs.preparation.outputs.stats_fgc == 'failure' || needs.preparation.outputs.stats_aoe == 'failure'
         run: |
           echo "Palmarès (Liquipedia) : ${{ needs.preparation.outputs.palmares }}"
           echo "Stats (sarpbc.org) : ${{ needs.preparation.outputs.stats }}"
@@ -150,4 +167,5 @@ jobs:
           echo "Stats Call of Duty (codmunity.gg) : ${{ needs.preparation.outputs.stats_cod }}"
           echo "Stats Fortnite (Liquipedia) : ${{ needs.preparation.outputs.stats_fn }}"
           echo "Stats FGC (Liquipedia) : ${{ needs.preparation.outputs.stats_fgc }}"
+          echo "Stats AoE (Liquipedia) : ${{ needs.preparation.outputs.stats_aoe }}"
           exit 1

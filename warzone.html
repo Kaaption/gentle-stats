@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warzone – Gentle Stats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gentle Stats</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+
+        <div class="has-dropdown">
+          <a href="#" class="active" aria-haspopup="true">Jeux</a>
+          <ul class="dropdown">
+            <li><a href="aoe.html">AoE</a></li>
+            <li><a href="call-of-duty.html">Call of Duty</a></li>
+            <li><a href="fgc.html">FGC</a></li>
+            <li><a href="fortnite.html">Fortnite</a></li>
+            <li><a href="rainbow-6.html">Rainbow 6</a></li>
+            <li><a href="rocket-league.html">Rocket League</a></li>
+            <li><a href="tft.html">TFT</a></li>
+            <li><a href="valorant.html">Valorant</a></li>
+            <li><a href="valorant-gc.html">Valorant GC</a></li>
+            <li><a href="warzone.html">Warzone</a></li>
+          </ul>
+        </div>
+
+        <a href="a-propos.html">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>Warzone</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container roster">
+
+        <div class="roster-block">
+          <h2>Joueurs</h2>
+          <div class="cards">
+          <a class="card-link" href="joueurs/enkeo.html">
+            <figure class="card">
+              <img src="img/warzone/enkeo.jpg" alt="Enkeo" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Enkeo</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/gromalok.html">
+            <figure class="card">
+              <img src="img/warzone/gromalok.jpg" alt="Gromalok" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Gromalok</figcaption>
+            </figure>
+          </a>
+          <a class="card-link" href="joueurs/niasen.html">
+            <figure class="card">
+              <img src="img/warzone/niasen.jpg" alt="Niasen" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>Niasen</figcaption>
+            </figure>
+          </a>
+          </div>
+        </div>
+
+        <div class="roster-block">
+          <h2>Coach</h2>
+          <div class="cards">
+          <a class="card-link" href="joueurs/yugokaa.html">
+            <figure class="card">
+              <img src="img/warzone/yugokaa.jpg" alt="YugoKaa" onerror="this.onerror=null; this.src='img/silhouette.svg'">
+              <figcaption>YugoKaa</figcaption>
+            </figure>
+          </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Palmarès</h2>
+
+        <h3 id="titre-saison">Saison 2026/2027</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-saison"></tbody>
+          </table>
+        </div>
+
+        <h3>Saisons précédentes</h3>
+        <div class="table-wrap">
+          <table class="palmares">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Événement</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="palmares-precedents"></tbody>
+          </table>
+        </div>
+
+        <p class="source">Source : Liquipedia (<a href="https://liquipedia.net/callofduty/Enkeo/Results">Enkeo</a>, <a href="https://liquipedia.net/callofduty/Gromalok/Results">Gromalok</a>, CC-BY-SA 3.0), mis à jour chaque jour.<br>
+          Tournois joués avec au moins deux joueurs de Gentle Mates, sans les qualifications, les petits tournois et les showmatchs.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/palmares-warzone.js"></script>
+  <script src="js/palmares.js"></script>
+
+</body>
+</html>
