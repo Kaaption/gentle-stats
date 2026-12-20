@@ -5,6 +5,23 @@
   --black: #000000;
 }
 
+/* ---------- Police des titres de page ----------
+   Archivo condensée, très grasse et penchée, proche du « M8 » du logo Gentle Mates.
+   Gratuite (licence : fonts/OFL.txt), servie par le site. */
+@font-face {
+  font-family: "Archivo Titres";
+  src: url("fonts/archivo-condensed-black-italic.woff2") format("woff2");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+.hero h1,
+.page-title h1 {
+  font-family: "Archivo Titres", system-ui, "Segoe UI", Arial, sans-serif;
+  font-style: italic;
+}
+
 /* ---------- Base ---------- */
 * {
   box-sizing: border-box;
@@ -78,13 +95,13 @@ a {
 
 /* ---------- Page d'accueil ---------- */
 .hero {
-  padding: 6rem 0;
+  padding: 4rem 0 2rem;
   text-align: center;
 }
 
 .hero h1 {
   margin: 0 0 1rem;
-  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-size: clamp(3.5rem, 13vw, 8rem);
   line-height: 1.1;
   font-weight: 900;
   color: var(--pink);
@@ -152,7 +169,7 @@ a {
 
 .page-title h1 {
   margin: 0 0 1rem;
-  font-size: clamp(2.25rem, 7vw, 3.5rem);
+  font-size: clamp(3rem, 10vw, 5.5rem);
   line-height: 1.1;
   font-weight: 900;
   color: var(--pink);
@@ -518,4 +535,44 @@ a {
 
 .about li + li {
   margin-top: 0.5rem;
+}
+
+/* Accueil : une tuile par jeu */
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 10rem;
+  padding: 1.5rem;
+  text-decoration: none;
+  background: var(--pink);
+  border: 3px solid var(--pink);
+  border-radius: 12px;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.game:hover,
+.game:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--black);
+}
+
+.game-name {
+  font-family: "Archivo Titres", system-ui, "Segoe UI", Arial, sans-serif;
+  font-size: 2.5rem;
+  font-style: italic;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.game-players {
+  font-weight: 600;
 }

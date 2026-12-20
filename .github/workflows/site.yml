@@ -108,6 +108,13 @@ jobs:
         continue-on-error: true
         run: perl scripts/maj-stats-fgc.pl "$RUNNER_TEMP/fgc-participations.json"
 
+      # sans requête : reprend les palmarès ci-dessus
+      - name: Mettre à jour les derniers podiums de l'accueil
+        if: github.event_name != 'push'
+        run: |
+          perl scripts/maj-accueil.pl > "$RUNNER_TEMP/accueil.js"
+          mv "$RUNNER_TEMP/accueil.js" js/palmares-accueil.js
+
       - name: Enregistrer les données si elles ont changé
         if: github.event_name != 'push'
         run: |
