@@ -18,7 +18,7 @@ bloc.querySelector('[data-part="assists"]').textContent = pourcent(joueur.part_a
 
 // Agents joués : du plus joué au moins joué (seuls ceux joués au moins une fois)
 const NOMS_AGENTS = { Kayo: "KAY/O" };
-const listeAgents = document.querySelector(".agents");
+const listeAgents = document.querySelector(".player-agents .agents");
 const agents = Object.entries(joueur.agents).sort((a, b) => b[1] - a[1]);
 
 if (agents.length === 0) {
