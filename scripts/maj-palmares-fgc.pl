@@ -14,6 +14,8 @@ use JSON::PP;
 # Pseudo (page Liquipedia) => date d'arrivée chez M8
 my %JOUEURS = (
   Wawa => '2025-11-26',
+  Kayne => '2026-12-24',
+  Paulee => '2026-12-24',
 );
 
 # Code du jeu dans la fiche du tournoi (|game=) => nom affiché
@@ -60,8 +62,13 @@ my %resultats;   # clé : date|tournoi|place, pour réunir deux joueurs M8 sur l
 my @participations;   # tous les tournois joués chez M8, pour les stats
 for my $joueur (sort keys %JOUEURS) {
   sleep 30;   # Liquipedia demande 30 s entre deux requêtes "parse"
-  my $html = telecharger("$API?action=parse&page=$joueur/Results&prop=text&format=json&formatversion=2")->{parse}{text}
-    or die "Réponse Liquipedia inattendue pour $joueur\n";
+  my $reponse = telecharger("$API?action=parse&page=$joueur/Results&prop=text&format=json&formatversion=2");
+  # Joueur qui n'a pas encore de page de résultats sur Liquipedia (nouvelle recrue) : ignoré pour l'instant
+  if (($reponse->{error}{code} // '') eq 'missingtitle') {
+    warn "$joueur : pas encore de page de résultats sur Liquipedia, ignoré pour l'instant\n";
+    next;
+  }
+  my $html = $reponse->{parse}{text} or die "Réponse Liquipedia inattendue pour $joueur\n";
   for my $ligne (split /<tr\b/, $html) {
     next unless $ligne =~ /row--body/;
     my ($date) = $ligne =~ /<td[^>]*>(\d{4}-\d\d-\d\d)</ or next;
