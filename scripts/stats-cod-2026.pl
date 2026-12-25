@@ -75,7 +75,7 @@ for my $id (sort { $a <=> $b } keys %matchs) {
   print "  match $id : ", (%present ? 'compté' : 'sans stats'), "\n";
 }
 
-# ---------- Totaux (mêmes calculs que scripts/maj-stats-codmunity.pl) ----------
+# ---------- Totaux (mêmes calculs que scripts/maj-stats-cod.pl) ----------
 for my $j (keys %stats) {
   for my $m (values %MODES) {
     my $t = $stats{$j}{$m};

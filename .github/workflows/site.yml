@@ -101,11 +101,11 @@ jobs:
         continue-on-error: true
         run: perl scripts/maj-stats-vlr.pl
 
-      - name: Mettre à jour les stats Call of Duty depuis codmunity.gg
+      - name: Mettre à jour les stats Call of Duty depuis Liquipedia et breakingpoint.gg
         id: stats_cod
         if: github.event_name != 'push'
         continue-on-error: true
-        run: perl scripts/maj-stats-codmunity.pl
+        run: perl scripts/maj-stats-cod.pl
 
       - name: Mettre à jour les stats Fortnite depuis Liquipedia
         id: stats_fn
@@ -164,7 +164,7 @@ jobs:
           echo "Palmarès (Liquipedia) : ${{ needs.preparation.outputs.palmares }}"
           echo "Stats (sarpbc.org) : ${{ needs.preparation.outputs.stats }}"
           echo "Stats Valorant (VLR.gg) : ${{ needs.preparation.outputs.stats_vlr }}"
-          echo "Stats Call of Duty (codmunity.gg) : ${{ needs.preparation.outputs.stats_cod }}"
+          echo "Stats Call of Duty (Liquipedia, breakingpoint.gg) : ${{ needs.preparation.outputs.stats_cod }}"
           echo "Stats Fortnite (Liquipedia) : ${{ needs.preparation.outputs.stats_fn }}"
           echo "Stats FGC (Liquipedia) : ${{ needs.preparation.outputs.stats_fgc }}"
           echo "Stats AoE (Liquipedia) : ${{ needs.preparation.outputs.stats_aoe }}"

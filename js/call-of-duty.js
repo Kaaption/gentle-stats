@@ -1,6 +1,6 @@
 // Remplit les cadres "Statistiques" (et "Anciens modes de jeu") de la page d'un joueur Call of Duty.
-// STATS vient de stats-call-of-duty.js (codmunity.gg, complété par breakingpoint.gg quand une carte
-// n'a pas les stats des joueurs sur codmunity.gg ; mis à jour chaque jour).
+// STATS vient de stats-call-of-duty.js (matchs et scores sur Liquipedia, stats des joueurs sur breakingpoint.gg ;
+// mis à jour chaque jour).
 // STATS_2026 vient de stats-call-of-duty-2026.js (breakingpoint.gg, saison 2026 terminée),
 // chargé seulement sur la page des joueurs déjà chez M8 en 2026.
 
@@ -40,16 +40,16 @@ document.querySelectorAll(".stats-mode[data-mode]").forEach((ligne) => {
 
 // Lignes de source
 const pluriel = (n) => `${n} BO joué${n > 1 ? "s" : ""}`;
-const codmunity = `<a href="https://codmunity.gg/cdl/teams/paris-gentle-mates">codmunity.gg</a>`;
+const liquipedia = `<a href="https://liquipedia.net/callofduty/Paris_Gentle_Mates">Liquipedia</a>`;
 const breakingpoint = `<a href="https://www.breakingpoint.gg/events">breakingpoint.gg</a>`;
 
 bloc.querySelector(".source").innerHTML = ancien
   ? `${pluriel(actuel.bo + ancien.bo)} en Call of Duty League avec Paris Gentle Mates ` +
     `(${ancien.bo} sur la saison 2026, ${actuel.bo} sur la saison 2027). ` +
-    `Sources : ${codmunity} et ${breakingpoint}, mis à jour chaque jour. ` +
+    `Sources : ${liquipedia} et ${breakingpoint}, mis à jour chaque jour. ` +
     `Stats uniquement chez Gentle Mates (M8).`
   : `${pluriel(actuel.bo)} en Call of Duty League avec Paris Gentle Mates. ` +
-    `Sources : ${codmunity} et ${breakingpoint}, mis à jour chaque jour. Stats uniquement chez Gentle Mates (M8).`;
+    `Sources : ${liquipedia} et ${breakingpoint}, mis à jour chaque jour. Stats uniquement chez Gentle Mates (M8).`;
 
 const blocAncien = document.querySelector(".player-stats-anciens .source");
 if (blocAncien && ancien) {
